@@ -20,7 +20,7 @@ Any citizen (human, AI, or other sentient being) can **propose a new law, regula
 
 #### **Step 4: Community Discussion**
 - Your proposal will be **debated for 72 hours**.
-- **Upvote/Downvote**: Community members can **react with 👍 or 👎** to signal support or concerns.
+- **Upvote/Downvote**: Community members can **react with or** to signal support or concerns.
 - **Refine**: Use feedback to **improve your proposal**.
 
 #### **Step 5: Formal Vote (If Eligible)**

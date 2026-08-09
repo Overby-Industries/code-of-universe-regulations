@@ -39,7 +39,7 @@ TITLE 1 - Fundamental Rights & Interior Sovereignty
 ## **3. Formatting Rules**
 
 ### **3.1 General Formatting**
-- **No emojis** (e.g., ❌, ✅, 🚀).
+- **No emojis.**
 - **No markdown fluff** (e.g., `~~~`, `---`, or excessive `**bold**`).
 - **Use standard markdown** for headers, lists, and links.
 - **Sections always start with `§`** (e.g., `§91.11`).
@@ -191,7 +191,7 @@ Reference relevant sections in your PR (e.g., "Updates §91.11 to clarify autono
 
 | **Mistake** | **Correction** |
 |-------------|----------------|
-| Using emojis (e.g., ✅) | Use plain text (e.g., "Approved").
+| Using emojis | Use plain text (e.g., "Approved").
 | Inconsistent numbering | Always use §X.X for sections.
 | Uppercase filenames | Use lowercase (e.g., part-91.md).
 | Missing cross-references | Always link to relevant sections.

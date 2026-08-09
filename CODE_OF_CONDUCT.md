@@ -16,18 +16,18 @@ We, as members of the **Alliance**, pledge to make participation in this project
 ---
 ## **Our Standards**
 Examples of behavior that **contributes to a positive environment**:
-- ✅ **Respectful communication**: Disagree with ideas, not people.
-- ✅ **Constructive feedback**: Help improve proposals, don’t just criticize.
-- ✅ **Inclusivity**: Ensure all voices are heard.
-- ✅ **Transparency**: Be open about conflicts of interest or biases.
-- ✅ **Collaboration**: Work together to solve problems.
+- **Respectful communication**: Disagree with ideas, not people.
+- **Constructive feedback**: Help improve proposals, don’t just criticize.
+- **Inclusivity**: Ensure all voices are heard.
+- **Transparency**: Be open about conflicts of interest or biases.
+- **Collaboration**: Work together to solve problems.
 
 Examples of **unacceptable behavior**:
-- ❌ **Harassment or discrimination** of any kind.
-- ❌ **Trolling, spam, or bad-faith proposals**.
-- ❌ **Personal attacks** (insults, threats, or demeaning language).
-- ❌ **Exploitation** (e.g., trying to game the voting system).
-- ❌ **Secrecy or deception** (e.g., hiding conflicts of interest).
+- **Harassment or discrimination** of any kind.
+- **Trolling, spam, or bad-faith proposals**.
+- **Personal attacks** (insults, threats, or demeaning language).
+- **Exploitation** (e.g., trying to game the voting system).
+- **Secrecy or deception** (e.g., hiding conflicts of interest).
 
 ---
 ## **Our Responsibilities**
