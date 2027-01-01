@@ -289,8 +289,8 @@ about something true.
 | §1.7(a) | Corresponds to `AdvocateRegistry::confers_authority()`, which returns false unconditionally | Implemented |
 | §1.5 | Standing is procedural and out of scope for the FSM | Not modelled |
 | §1.6(e) | The advocate's duty is substantive and has no structural expression | Not modelled |
-| CUR-E.2 | Extraction and ISRU environmental standards | To be drafted |
-| CUR-E.3 through CUR-E.6 | Reserved | To be drafted |
+| CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Drafted |
+| CUR-E.3 through CUR-E.6 | No subject assigned. See the note on what no Part yet carries | Reserved |
 | §1.2(d)-(e), §1.7(b)(5), §1.7(g)-(h) | Conformance amendments from the RFAL Ecosystem Bill; substantive rather than structural, no library representation | Not modelled |
 
 Note on §1.6 and CUR-A §7.7. Both Parts require an advocate to be free of
@@ -321,3 +321,21 @@ does the work; the function only makes it legible.
 What remains unmodelled is §1.6(e), the content of the advocate's duty. The
 library represents that an eligible advocate was appointed and had access, not
 what they concluded.
+
+Note on what no Part yet carries. CUR-E.3 through CUR-E.6 have been reserved since
+this Part was first drafted, and no Part, manual, or source assigns any of them a
+subject. They are left reserved for that reason. Two RFAL bills nevertheless contain
+articles that this domain implements only in part, and the gap is recorded so that
+whoever assigns the subjects can see it:
+
+| RFAL article | What CUR-E carries now | What no Part states operatively |
+|---|---|---|
+| Plant Life Bill Articles 2 and 3 | The ES scale at §1.4; extraction at CUR-E.2 §2.5 | Process before clearing an assessed plant system; gratuitous destruction |
+| Plant Life Bill Article 5 | Nothing | Continuity of lineage, seed sovereignty, and the prohibition on engineered sterility |
+| Ecosystem Bill Articles 2 and 3 | The definitions at §1.2(d) and §1.2(e) | A prohibition on severing connectivity or flow, and the process before material alteration outside extraction |
+| Ecosystem Bill Article 6 | Restoration at CUR-E.2 §2.6(e) | The rule that restoration elsewhere does not offset destruction |
+| Ecosystem Bill Article 7 | §1.6(b), §1.7(b)(4), §1.7(h) | The consent procedure itself |
+
+CUR-E.1 §1.1(b) refers to "the RFAL Plant Life Bill and the Parts implementing it",
+and CUR-A.7 §7.1(b)(1) routes plant systems to this domain. At present those
+references reach the bill and this Part, and no dedicated Part.

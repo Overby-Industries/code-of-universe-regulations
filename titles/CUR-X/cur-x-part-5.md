@@ -245,4 +245,4 @@ stating it is better than implying more.
 | §5.6(b), §5.6(f) | The amendment threshold and the independent concurrence are procedural; the library's amendment validator can enforce the first | Gap, tractable |
 | §5.7(d) | A consumer resolving corrections correctly cannot be enforced by the publisher; it is a constraint on consumers | Not modelled |
 | CUR-X.1 | Definitions and Scope for the Cross-Domain layer | Drafted |
-| CUR-X.2 | Reserved | To be drafted |
+| CUR-X.2 | No subject assigned, per CUR-X.1 §1.5 | Reserved |
