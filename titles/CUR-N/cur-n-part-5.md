@@ -280,8 +280,8 @@ that keeps amnesty from operating at the Target's expense.
 | §5.8(b) | Corresponds to `is_adjudicated` / `supports_measure` and to `latest_sanctionable_violation`; a measure cannot become active against an allegation | Implemented |
 | §5.10(e) | Corresponds to `VS_OVERTURNED` and the one-way `adjudication_permitted` table | Implemented |
 | CHIM.1 | Amnesty and Disclosure procedure referenced by §5.6 and by CUR-N.2 §2.8(d) | Drafted at `docs/manuals/operational/chim/CHIM.1.md` |
-| CUR-N.1 | Definitions and Scope for the domain | To be drafted |
-| CUR-N.3 | Reserved | To be drafted |
+| CUR-N.1 | Definitions and Scope for the domain | Drafted |
+| CUR-N.3 | No subject assigned | Reserved |
 
 Gap closed in `libcur`, and a correction. The first draft of this Part recorded
 that `ViolationRecord` had "no state distinguishing an allegation from a

@@ -103,7 +103,7 @@ relationship as a lever.
 child's vulnerability called out specifically.** Manipulation through fear,
 guilt, shame, or exploitation of childhood is listed as coercive worship
 alongside targeting of the grieving, the ill, and the isolated. *(CUR-D.6
-§6.3(a)(3), §6.3(a)(10))*
+§6.3(b)(3), §6.3(b)(10))*
 
 **A threat that reaches beyond disagreement into consequence is coercion,
 whatever the subject.** Making love, shelter, standing in the family, or
@@ -159,7 +159,7 @@ community "without penalty, coercion, or loss of any right")*
 as a weapon, specifically.** Removal from family imposed as punishment for
 revising or leaving a tradition is listed alongside excommunication and social
 punishment as coercion the Code refuses, whoever imposes it. *(CUR-H.2
-§2.3(b)(3))*
+§2.3(d)(3))*
 
 **This does not reach while they are a minor in your care in the way it will
 once they are an adult** — see section 8. What it means now is that the

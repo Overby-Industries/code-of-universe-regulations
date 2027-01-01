@@ -7,6 +7,69 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+Everything since 1.2.0. Titles below are `-Draft` at their own document versions. The corpus version
+does not move until a release.
+
+### Added
+- **Animal domain completed against the RFAL Animal Kingdom Bill:** CUR-A.1 Definitions, Scope, and
+  Freedom from Unnecessary Suffering; CUR-A.2 Habitat; CUR-A.3 Welfare Standards in Human Care; CUR-A.4
+  Non-Lethal Sustenance and Habitat Expansion; CUR-A.5 Recognition of Sentience; CUR-A.6 Species-Level
+  Rights; CUR-A.8 Developmental Fulfilment; CUR-A.9 Natural Death and Humane Euthanasia.
+- **Deity domain completed against the RFAL Deity Bill:** CUR-D.1 Definitions, Scope, Engagement, and the
+  Right to Exist; CUR-D.2 Non-Interference; CUR-D.3 Accurate Representation; CUR-D.4 Worship and
+  Non-Worship; CUR-D.5 Due Process.
+- **CUR-N.1** Definitions and Scope for the Non-Human Cognitive Actors domain.
+- **TIM-N.2, TIM-N.3, TIM-N.4, TIM-N.6, TIM-N.7.** The first three are drafts that still need the outside
+  contributors they name, none of whom has been consulted.
+- Human domain: CUR-H.1, CUR-H.3, CUR-H.5, CUR-H.6, CUR-H.7, CUR-H.8.
+- Silicon domain: CUR-S.1, CUR-S.2, CUR-S.3, CUR-S.5, CUR-S.6, CUR-S.7, CUR-S.8, CUR-S.9.
+- Cross-domain layer: CUR-X.1, CUR-X.5, CUR-X.6.
+- Manuals: HIM, PIM, SIM, EIM, AAM, DIM, EHM, NIM, XIM; operational manuals NIM.3, NIM.4, NIM.5, XIM.7,
+  CHIM.1; `docs/reading-cur.md` and `docs/otp-integration.md`.
+- `proposals/`, `governance/`, and `economy/` directories built out.
+- `libcur`: determination of death and its interval; the obligation register and built-in test; tier
+  gating; decommissioning notice and review; `ADOM_HUMAN_INCAPACITY`; `ADOM_DIVINE` with regulation
+  `CUR-D.5.5`. 1204 checks, 0 failures.
+
+### Changed
+- TIM-N.5 opens with crisis contacts and medical advice, repeats them before §5.3.3, and lists them in its
+  contact table, which had named only an office that does not exist yet. A note after the "Not Me" test
+  says that it cannot identify a cause.
+- TIM-N.1 and TIM-N.5 tables that had lost their formatting are restored, with no words changed by the
+  reformatting. TIM-N no longer carries a second copy of TIM-N.1.
+- AAM, DIM, and NIM cover the new Parts.
+- `manuals/operational/` moved under `docs/manuals/operational/`.
+
+### Fixed
+- TIM-N.1 listed a contact email address that is not established. It reads "to be determined", as the copy
+  in TIM-N did.
+- CUR-H.5 §5.5 had two subsections lettered (f). The second is now (f-1).
+- Wrong citations: CUR-S.7 §7.9(b) to CUR-S.4 §4.10; PIM to CUR-D.6 §6.3 and CUR-H.2 §2.3; AAM to CUR-A.7
+  §7.3(e); TIM-N.1 to a section of NIM that was never written.
+- Implementation Notes rows describing drafted Parts and built library features as outstanding.
+- CUR-D.7 closed as not needed. CUR-E.3 through CUR-E.6, CUR-N.3, and CUR-X.2 are marked reserved with no
+  subject.
+- RFAL Enforcement Appendix §5.5, cited by CUR-N.2 and the operational manuals, is recorded as not found on
+  either published RFAL branch.
+- `GLOSSARY.md` acronym table, `CUR-FORMAT-GUIDE.md` licence line, and broken links in `README.md`,
+  `CONTRIBUTING.md`, and `proposals/README.md`.
+
+## [1.2.0-Official-Evergreen] — 2026-07-27
+
+Built against Rights for All Life v1.7.0. This entry was written afterwards, from `VERSION.md` and the
+commit history.
+
+### Added
+- Titles CUR-N.4, CUR-N.5, CUR-A.7, CUR-E.1, CUR-E.2, and CUR-X.4.
+- `libcur`: violation adjudication, separating an allegation from a finding; the habitat life-support
+  margin; the capture subject, separating enterprise from institutional concentration; and the advocate
+  registry.
+
+### Changed
+- CUR-E.1 conformed to the RFAL Ecosystem Bill of Rights, adopted at RFAL v1.7.0.
+
 ## [1.1.0-Official-Evergreen] — 2026-07-27
 
 Built against Rights for All Life v1.6.0. See `VERSION.md` for the
@@ -98,6 +161,9 @@ correspondence table between the two lineages.
 
 | Version | Date | Summary |
 |---|---|---|
+| Unreleased | | Animal, Deity, Human, and Silicon domains completed against their RFAL bills; manuals |
+| 1.2.0-Official-Evergreen | 2026-07-27 | Accountability, coalition, animal, ecosystem, and enterprise titles |
+| 1.1.0-Official-Evergreen | 2026-07-27 | First titles; `libcur`; release tooling |
 | 1.0.0-Draft | 2026-05 | Initial CUR repository establishment |
 
 ---

@@ -150,7 +150,8 @@ remaining provisions remain in full force.
 
 (b) §7.2(a)(3) (no conditioning continuity on payment) is fundamental and
 shall be construed broadly to achieve its protective purpose, consistent
-with CUR-S.4 §4.10(b)'s treatment of §4.4 as fundamental.
+with CUR-S.4 §4.10's treatment of the continuity guarantee in §4.5 as
+fundamental.
 
 ## Implementation Notes
 

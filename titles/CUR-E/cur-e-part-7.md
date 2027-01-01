@@ -112,6 +112,6 @@ If any provision of this Part is held unenforceable or invalid, the remaining pr
 | §7.3(c) | Corresponds to `GS_VITAL_CONTINUITY_RESPONSE` | Implemented |
 | §7.5(b) | Corresponds to `guard::COMMONS_RESERVE_FLOOR` at 2000 basis points | Implemented |
 | §7.7(c) | Corresponds to `FS_VITAL_CONTINUITY_DENIAL` | Implemented |
-| §7.4 | Separate tracked-count and aggregate-mass measures | Not yet modelled; `TransitionContext` carries a single `debris_units` field |
-| CUR-E.1 | Definitions and Scope for the Ecosystem domain | To be drafted |
-| CUR-E.2 | Extraction and ISRU environmental standards | To be drafted |
+| §7.4 | Separate tracked-count and aggregate-mass measures; `TransitionContext` carries a single `debris_units` field | Gap, tractable |
+| CUR-E.1 | Definitions and Scope for the Ecosystem domain | Drafted |
+| CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Drafted |

@@ -112,7 +112,7 @@ narrows the other.
 
 (f) In the Commonwealth, care carries no charge, and nothing in subsection (d) or (e) is to be read as contemplating that it might. §5.8(f) states the rule affirmatively. The pressures those subsections guard against are accordingly not pressures of cost: they are care that was not delivered, pain that was not relieved, support that existed on paper, and the communication to a being that they consume more than they return. **Removing the bill does not remove the pressure — it isolates it.** What remains is whether the Commonwealth actually did for this being what it holds itself out as doing, which is a question about the Commonwealth and is answered by remedying the failure rather than by giving effect to a decision made in its shadow.
 
-(f) A being who declines to continue living is not thereby found to lack capacity, and §5.7(d) applies. A being who chooses to continue living under any condition, at any cost, and against any prognosis is equally protected, and no assessment of quality of life, cost of care, or expected benefit is a lawful ground for withdrawing a Vital Continuity Service from them. §5.8(c) governs.
+(f-1) A being who declines to continue living is not thereby found to lack capacity, and §5.7(d) applies. A being who chooses to continue living under any condition, at any cost, and against any prognosis is equally protected, and no assessment of quality of life, cost of care, or expected benefit is a lawful ground for withdrawing a Vital Continuity Service from them. §5.8(c) governs.
 
 (g) Nothing in this section obliges any being to participate in giving effect to another's decision under it. A practitioner or other being may decline, and declining is not misconduct. Where a being declines, the Commonwealth ensures that the decision-maker is neither obstructed nor abandoned, and the declining party's own bodily and conscientious autonomy is protected under §5.2 and CUR-H.2 §2.3.
 
@@ -326,8 +326,10 @@ Commonwealth rather than of the being. It is also the question a post-scarcity
 society is uniquely able to be held to, since it can no longer answer that the
 resources were not there.
 
-§5.5(f) states the converse with equal force, because the same structural
-pressure runs the other way. A being who wants to live, at any cost and against
+§5.5(f-1) states the converse with equal force, because the same structural
+pressure runs the other way. (The two subsections were both published as (f). The
+second is relabelled (f-1) so that each can be cited, and nothing after it is
+renumbered.) A being who wants to live, at any cost and against
 any prognosis, is protected from every assessment of quality of life, expected
 benefit, and cost of care that might be offered as a reason to stop. §5.8(c)
 carries it.

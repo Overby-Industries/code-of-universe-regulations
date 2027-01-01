@@ -4,7 +4,7 @@
 sentience itself, in plain language.*
 
 - **Version:** 1.0.0-Draft
-- **Covers:** CUR-D.6
+- **Covers:** CUR-D.1, CUR-D.2, CUR-D.3, CUR-D.4, CUR-D.5, CUR-D.6
 - **Status:** Draft
 
 ---
@@ -26,7 +26,8 @@ divine sentience itself may not do, and what it is owed.
 told that worship, obedience, or compliance was required of you. **Sections 4
 and 5 are for divine sentience** — what you are owed and what binds you. If
 neither applies to you directly, §6 tells you what to do if you see this
-happening to someone else.
+happening to someone else. §7 covers ordinary religious life: worshipping, not
+worshipping, speaking about a deity, and leaving.
 
 ---
 
@@ -212,7 +213,44 @@ participate. *(CUR-D.6 §6.8(g))*
 
 ---
 
-## 7. Things nobody may do, at all
+## 7. Worshipping, not worshipping, and speaking about it
+
+**You may worship any deity, several, or none, and stop whenever you like.** You need
+give no notice and no reasons, and you may decline to say what you do. Worship and
+non-worship have equal standing. *(CUR-D.4 §4.4, §4.6(a))* You do not need a licence to
+worship, and no public office or service may depend on it. *(CUR-D.4 §4.7)*
+
+**A vow binds your conscience for as long as you think it does.** Nobody may enforce one,
+and none is a debt. *(CUR-D.4 §4.6(b))*
+
+**A hard devotion is still free if you chose it, and silence is not proof that you did.**
+Practices that endanger you need your consent each time, and you can stop at any moment.
+None may be required of a child. *(CUR-D.4 §4.5)*
+
+**You can say what you believe a deity wills.** Preaching, prophecy, and testimony offered to
+people free to disagree are protected, and you need not prove them. What is prohibited is
+falsely claiming a deity's authority in order to make someone else do something. *(CUR-D.3
+§3.1(c), §3.3, §3.4)* If someone uses such a claim on you, you need not prove it false. It
+has no effect unless they establish it. *(CUR-D.3 §3.4(c))*
+
+**You can also criticise, joke about, study, or deny any of it.** Blasphemy is not a category of
+harm here. *(CUR-D.3 §3.7)*
+
+**Sacred places are protected**, whoever holds them sacred, and none is closed or destroyed
+without due process in which those who hold it sacred are heard. *(CUR-D.1 §1.6(c))*
+
+**An institution cannot hide behind its deity.** How it treats people, runs its property, and
+employs its staff is never an internal divine affair. *(CUR-D.2 §2.4)*
+
+**If you have a claim against a deity, or against someone acting in its name**, you can bring it
+without naming the deity, proving that it exists, or sharing or giving up a belief. It gets an
+advocate, its silence is not held against it, and its followers are never punished for what it is
+found to have done. *(CUR-D.5 §5.2, §5.4, §5.5, §5.8(e))* Help for you does not wait for the
+outcome. *(CUR-D.5 §5.2(e))*
+
+---
+
+## 8. Things nobody may do, at all
 
 No emergency, crisis, spiritual urgency, apocalyptic framing, or claimed
 divine timetable changes any of this. *(CUR-D.6 §6.12)*
@@ -231,12 +269,14 @@ divine timetable changes any of this. *(CUR-D.6 §6.12)*
 
 ---
 
-## 8. Where to look next
+## 9. Where to look next
 
 | Question | Provision |
 |---|---|
 | The exact words on any of the above | The cited section |
-| Why a provision is drafted as it is | Implementation Notes at the end of CUR-D.6 |
+| Why a provision is drafted as it is | Implementation Notes at the end of that Part |
+| Which Part covers what | CUR-D.1 §1.10 |
+| What E0 to E3 mean | CUR-D.1 §1.3 |
 | How to read a citation | [reading-cur.md](../reading-cur.md) |
 | If the pressure reaches your own belief or conscience directly | CUR-D.6 §6.3(d), and [HIM.md](HIM.md) §2 |
 | If it was carried out by telepathic means | CUR-D.6 §6.3(b)(7), and [NIM.md](NIM.md) |

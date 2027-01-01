@@ -1,6 +1,6 @@
 // cur_advocate.h — representation of interests that cannot speak for
 // themselves. CUR-A §7.7 (animal advocates), CUR-E §1.6 (environmental
-// advocates).
+// advocates), CUR-H.5 §5.7(g) (human incapacity), CUR-D.5 §5.5 (deities).
 //
 // The two sections are drafted in parallel and this header implements both,
 // because their disqualifications are identical and CUR-E §1.6(d) says so
@@ -52,6 +52,17 @@ enum AdvocateDomain : uint8_t {
     // identical disqualifications the other two do and needs no appoint()
     // changes beyond being a third value appoint() already treats generically.
     ADOM_HUMAN_INCAPACITY,
+
+    // CUR-D.5 §5.5 — a deity that does not communicate directly and verifiably.
+    // §5.5(c) states the same disqualifications and cites CUR-A §7.7(c)-(d) as
+    // their source, so this is again a value and not a change to appoint().
+    //
+    // Two things this domain deliberately does not add. §5.5(d) provides that
+    // being an adherent, of any tradition or none, is not a disqualification,
+    // so no belief is declared on the form and none can be asked for. And
+    // §5.5(e) provides that the advocate is not the deity's voice, which
+    // confers_authority() already answers for every domain at once.
+    ADOM_DIVINE,
 
     ADOM_COUNT
 };

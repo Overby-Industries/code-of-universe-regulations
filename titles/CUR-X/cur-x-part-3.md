@@ -164,7 +164,7 @@
 | §3.3(a)(4)-(6) | Precedence rules are not yet modelled; `libcur` evaluates one regulation set rather than resolving between domains | Not modelled |
 | §3.7 | Representation and standing are procedural and out of scope for the FSM | Not modelled |
 | CUR-X.1 | Definitions and Scope for the Cross-Domain layer | Drafted |
-| CUR-X.2 | Reserved | To be drafted |
+| CUR-X.2 | No subject assigned, per CUR-X.1 §1.5 | Reserved |
 
 Note on §3.3 and `libcur`. The library composes regulations by union: where
 several apply to an event, every guard mask must hold, which is always the more

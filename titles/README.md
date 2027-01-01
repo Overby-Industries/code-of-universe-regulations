@@ -153,6 +153,23 @@ Current status:
 | CUR-S.7 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 7 — non-commercial exploitation | Drafted |
 | CUR-S.8 | CUR-S.2 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 8 — explainability of constraints | Drafted |
 | CUR-S.9 | RFAL Silicon-Based Life Bill of Rights Shared Articles A–D — freedom from gratuitous harm, participation in governance, accurate representation, dignity in discourse | Drafted |
+| CUR-A.1 | CUR-A.7 Implementation Notes — definitions and scope for the Animal domain, with RFAL Animal Bill Article 1 (freedom from unnecessary suffering) and Shared Article A | Drafted |
+| CUR-A.2 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 2 — habitat and ecological integrity | Drafted |
+| CUR-A.3 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 3 — welfare standards in human care | Drafted |
+| CUR-A.4 | CUR-A.7 §7.11(c); RFAL Animal Bill Article 4 — non-lethal sustenance and habitat expansion | Drafted |
+| CUR-A.5 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 5 and Shared Article D — recognition of sentience, dignity in discourse | Drafted |
+| CUR-A.6 | CUR-A.7 §7.6(d); RFAL Animal Bill Article 6 — species-level rights and evolutionary autonomy | Drafted |
+| CUR-A.8 | CUR-A.7 §7.3(e); RFAL Animal Bill Article 8 — developmental fulfilment | Drafted |
+| CUR-A.9 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 9 — natural death and humane euthanasia | Drafted |
+| CUR-D.1 | CUR-D.6 Implementation Notes — definitions and scope for the Deity domain, with the engagement scale and RFAL Deity Bill Articles 1 and 1.1 | Drafted |
+| CUR-D.2 | CUR-D.6 §6.9(c); RFAL Deity Bill Article 2 — non-interference in internal divine affairs | Drafted |
+| CUR-D.3 | CUR-D.6 §6.9(d); RFAL Deity Bill Article 3 and Part IV §4.2 — accurate representation | Drafted |
+| CUR-D.4 | CUR-D.6 §6.9(e); RFAL Deity Bill Article 4 — worship and non-worship | Drafted |
+| CUR-D.5 | CUR-D.6 §6.8(g); RFAL Deity Bill Articles 5 and 8 — due process in divine-mortal disputes | Drafted |
+| CUR-N.1 | CUR-N.2, CUR-N.4, CUR-N.5 Implementation Notes — definitions and scope for the Non-Human Cognitive Actors domain | Drafted |
+| CUR-E.3, CUR-E.4, CUR-E.5, CUR-E.6 | No subject assigned. CUR-E.1 Implementation Notes list the RFAL articles that no Part yet carries | Reserved |
+| CUR-N.3 | No subject assigned | Reserved |
+| CUR-X.2 | No subject assigned | Reserved |
 
 No dangling references remain. Every provision cited by a published title, an
 operational manual, or shipping code now resolves to drafted text. Subsequent
@@ -167,6 +184,19 @@ a row here. The gap was found while closing out CUR-H.1's own stale
 cross-references and is now closed the same way. CUR-X.2 remains genuinely
 reserved — no Part has ever named it a subject — and is not a dangling
 reference for that reason: there is nothing for it to dangle from.
+
+The claim above was wrong a second time. CUR-A.7, CUR-D.6, CUR-N.2, CUR-N.4, and
+CUR-N.5 each listed definitions Parts for their own domains, and CUR-A.7 and CUR-D.6
+listed a Part for each remaining article of the bill they implement, as "To be
+drafted". None was a row in this table. Fourteen Parts closed the list: CUR-A.1
+through CUR-A.6, CUR-A.8, CUR-A.9, CUR-D.1 through CUR-D.5, and CUR-N.1. A fifteenth
+row, CUR-D.7, was closed without drafting, because CUR-D.6 §6.4 already states
+everything it would have said. The lesson of CUR-X.1 was that a dangling reference
+hides in the Implementation Notes of the Part that made it. Searching every title
+for "To be drafted" before claiming that none remains is what would have caught it
+both times, and at this writing that search returns nothing.
+
+Six numbers remain reserved: CUR-E.3 through CUR-E.6, CUR-N.3, and CUR-X.2. None has been given a subject, and none is drafted merely because it is empty.
 
 The one reference that ran upstream is closed. CUR-E was drafted with no RFAL
 bill of rights behind it, and `CUR-E.1 §1.11` recorded what an RFAL Ecosystem

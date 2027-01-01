@@ -104,21 +104,42 @@ Rights that cannot be taken away because they arise from what a being is, not fr
 | CUR-H | Human Regulations |
 | CUR-S | Silicon-Based Life Regulations |
 | CUR-A | Animal Regulations |
-| CUR-D | Deity & Divine Accountability Regulations |
-| CUR-E | Ecosystem Regulations |
-| CUR-X | Cross-Domain & Inter-Bill Regulations |
+| CUR-D | Deity and Divine Accountability Regulations |
+| CUR-E | Ecosystem and Environment Regulations |
+| CUR-N | Non-Human Cognitive Actors Regulations |
+| CUR-X | Cross-Domain Regulations |
+| RFAL | Rights for All Life |
+| RALC | Rights for All Life Charter |
+| PDDC | Progressive Direct Democracy Constitution |
+| CREF | Constitutional Rights Enforcement Framework (CUR-FOUNDATION-012) |
+| CTAF | Constitutional Transparency and Audit Framework (CUR-FOUNDATION-010) |
 | FSM | Finite State Machine |
 | NCEE | Non-Consensual Energy Extraction |
-| HIM | Human Information Manual |
-| SBLM | Silicon-Based Life Manual |
-| AIM | Animal Information Manual |
-| DIM | Deities Information Manual |
-| XIM | Cross-Domain Information Manual |
-| PIM | Parental Information Manual |
-| CIM | Cosmic Information Manual |
-| TIM | Threshold Information Manual |
-| SIM | Scale Information Manual |
-| GIM | Governance Information Manual |
+| ES-0 to ES-3 | Ecological standing scale (CUR-E.1 §1.4) |
+| E0 to E3 | Engagement scale for divine sentience (CUR-D.1 §1.3) |
+| CP-0 to CP-3 | Coercive practice scale (CUR-N.5 §5.2A) |
+
+### Manuals
+
+| Acronym | Full Name | Kind |
+|---|---|---|
+| HIM | Human Information Manual | Information |
+| PIM | Parent Information Manual | Information |
+| SIM | Silicon Information Manual | Information |
+| EIM | Enterprise Information Manual | Information |
+| AAM | Animal Advocate Manual | Information |
+| DIM | Deities Information Manual | Information |
+| EHM | Ecosystem and Habitat Manual | Information |
+| NIM | Non-Human Cognitive Actor Information Manual | Information |
+| XIM | Cross-Domain Information Manual | Information |
+| TIM-N | Telepathic Incident Manual | Operational |
+| NIM.3, NIM.4, NIM.5 | Non-Human Cognitive Actor Operational Manual | Operational |
+| XIM.7 | Telepathic Incident Review Board procedure | Operational |
+| CHIM.1 | Amnesty and Disclosure procedure | Operational |
+
+Earlier versions of this table listed SBLM, AIM, CIM, TIM, and GIM, and expanded SIM as
+"Scale Information Manual". No document uses those names. The Silicon-Based Life manual is SIM
+and the animal manual is AAM.
 
 ---
 
@@ -133,4 +154,4 @@ Rights that cannot be taken away because they arise from what a being is, not fr
 
 *This glossary is maintained as part of the Code of Universe Regulations democratic process.*
 *Definitions are living and may evolve through the proposal process.*
-*Version 1.5.1-Draft — May 2026*
+*Version 1.0.0-Draft. Definitions as of May 2026; acronym reference updated December 2026.*

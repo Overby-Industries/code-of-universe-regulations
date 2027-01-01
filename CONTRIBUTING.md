@@ -7,7 +7,7 @@
 Any citizen (human, AI, or other sentient being) can **propose a new law, regulation, or amendment** to the CUR. Here’s how:
 
 #### **Step 1: Check for Duplicates**
-- Browse the [`proposals/ACTIVE`](proposals/ACTIVE) and [`proposals/ARCHIVE`](proposals/ARCHIVE) folders to ensure your idea hasn’t already been proposed.
+- Browse the [`proposals/ACTIVE`](proposals/ACTIVE) and [`proposals/ARCHIVED`](proposals/ARCHIVED) folders to ensure your idea hasn’t already been proposed.
 
 #### **Step 2: Use the Template**
 - Copy the [`proposals/TEMPLATE.md`](proposals/TEMPLATE.md) file and fill it out.
@@ -47,7 +47,7 @@ Any citizen (human, AI, or other sentient being) can **propose a new law, regula
 ### **4. Improve Documentation**
 - **Found a typo?** Fix it and submit a PR.
 - **Have a better explanation?** Suggest edits to any `.md` file.
-- **Want to add a historical case study?** Contribute to [`history-lessons/`](history-lessons)!
+- **Want to add a historical case study?** Submit a proposal. No directory holds case studies yet, and the first accepted one will create it.
 
 ---
 ### **5. Spread the Word**

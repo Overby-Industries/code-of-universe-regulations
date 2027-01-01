@@ -217,7 +217,7 @@ the fault occurred earlier, at the point the margin was not provided.
 | §2.2(c), §2.2(d) | Corresponds to `guard::LIFE_SUPPORT_MARGIN` and regulation `CUR-E.2.2`, applied to `EV_DOCKING` | Implemented |
 | §2.4(b) | Pre-operation life assessment is procedural | Not modelled |
 | §2.6(c) | The irreversibility stopping rule is adjudicative | Not modelled |
-| CUR-E.3 through CUR-E.6 | Reserved | To be drafted |
+| CUR-E.3 through CUR-E.6 | No subject assigned, per CUR-E.1 Implementation Notes | Reserved |
 
 Note on §2.2(c) and the library. The reserve obligation is now enforced rather
 than stated. `TransitionContext` carries `life_support_reserve_units` and
@@ -244,6 +244,7 @@ afterwards there is no version of the decision that respects everyone aboard.
 Both refusals and admissions are logged, so a habitat turning beings away is
 reviewable under §2.7.
 
-Two library extensions identified by the titles remain outstanding: the advocate
-registry (CUR-A §7.7, CUR-E §1.6) and the enterprise concentration flag
-(CUR-X §4.2).
+Two further library extensions identified by the titles were outstanding when
+this Part was drafted, and both have since been built: the advocate registry
+(CUR-A §7.7, CUR-E §1.6), as `AdvocateRegistry`, and the enterprise concentration
+flag (CUR-X §4.2), as the `CaptureSubject` carried by the Capture Risk Index.
