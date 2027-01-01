@@ -8,7 +8,7 @@
 - **Status:** Draft
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-H.4, CUR-N.2, CUR-X.3
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.6.0 Article 7 (Protection from Cognitive Harm), Shared Article B (Participation Through Advocates), and Shared Article C (Accurate Representation); RFAL Tier Assessment Protocol
-- **Referenced by:** CUR-N.2 §2.7, CUR-X §3.7(b)(1), CUR-H.2 §2.10, CUR-H.4 §4.12, CUR-N.4 §4.13, CUR-N.5 §5.11, CUR-D.6 §6.10, RFAL Plant Life Bill §5
+- **Referenced by:** CUR-A.1 through CUR-A.6, CUR-A.8, CUR-A.9, CUR-N.2 §2.7, CUR-X §3.7(b)(1), CUR-H.2 §2.10, CUR-H.4 §4.12, CUR-N.4 §4.13, CUR-N.5 §5.11, CUR-D.6 §6.10, RFAL Plant Life Bill §5
 
 Numbering note. No existing citation pins a Part number for this domain — the
 corpus cites `CUR-A` as a whole. Part 7 is chosen to align with RFAL Animal
@@ -265,7 +265,7 @@ and rarely examined, and PDDC §12.6 admits no exception for it.
 | §7.9 | Corresponds to `FS_VITAL_CONTINUITY_DENIAL`, `EV_VITAL_CONTINUITY_DENIED`, and `GS_VITAL_CONTINUITY_RESPONSE` | Implemented |
 | §7.11 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
 | §7.12(a) | Corresponds to `LogRecord` with `actor`, `actor_id`, and post-transition state columns | Implemented |
-| §7.3 | No corresponding regulation. `DOMAIN_ANIMAL` carries no rules in the baseline set | Not modelled |
+| §7.3 | No corresponding regulation. `DOMAIN_ANIMAL` carries one rule in the baseline set, `CUR-A.7.7` on advocates, and none on conditions of care | Not modelled |
 | §7.7(a) | Corresponds to `AdvocateRegistry::appoint()` and to regulation `CUR-A.7.7` on `EV_REPRESENTED_DETERMINATION` | Implemented |
 | §7.7(b) | Corresponds to `AdvocateDeclaration::expertise_demonstrated`, which defaults false | Implemented |
 | §7.7(c), §7.7(d) | Corresponds to `appoint()` returning a refusal rather than a record; §7.7(c)(3) is checked against the register rather than declared | Implemented |
@@ -274,9 +274,9 @@ and rarely examined, and PDDC §12.6 admits no exception for it.
 | §7.7(h) | Corresponds to `EV_ADVOCATE_APPOINTED` and to `to_string(AdvocateResult)` naming the failed subsection | Implemented |
 | §7.6 | Standing is procedural and out of scope for the FSM | Not modelled |
 | §7.7(e), §7.7(f) | The advocate's duty is substantive and has no structural expression | Not modelled |
-| CUR-A.1 | Definitions and Scope for the Animal domain, including the tier model in full | To be drafted |
-| CUR-A.2 through CUR-A.6 | RFAL Animal Bill Articles 1 through 6 | To be drafted |
-| CUR-A.8, CUR-A.9 | Developmental Fulfillment and Natural Death, if given their own Parts | To be drafted |
+| CUR-A.1 | Definitions and Scope for the Animal domain, including the tier model in full, and RFAL Animal Bill Article 1 | Drafted |
+| CUR-A.2 through CUR-A.6 | RFAL Animal Bill Articles 2 through 6 | Drafted |
+| CUR-A.8, CUR-A.9 | Developmental Fulfilment, and Natural Death and Humane Euthanasia | Drafted |
 
 Note on `DOMAIN_ANIMAL` and §7.7. The baseline regulation set carries no other
 animal-domain rules, and most of this Part is not FSM-shaped: cognitive harm is
