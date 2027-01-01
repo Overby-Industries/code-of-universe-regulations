@@ -284,10 +284,11 @@ of a Responsible Being remains a forbidden transition under PDDC §12.3(a)(4).
 | §4.12(a) | Corresponds to `LogRecord` with `actor`, `actor_id`, `violation_id`, `sanction_id` and post-transition state columns | Implemented |
 | §4.3 | Due process is procedural; the FSM models its completion as `guard::DUE_PROCESS_COMPLETE` but not its content | Partially implemented |
 | §4.4 | Degree determination is adjudicative and out of scope for the FSM | Not modelled |
-| §4.7(d), (e) | Review intervals and maximum durations are not modelled; the library has no timer | Not modelled |
+| §4.7(d) | Corresponds to `ObligationKind::OBLIG_REVIEW_RESTRICTION` and `ObligationRegister::restriction_supported()`: a review that lapses withdraws support for the isolation | Implemented |
+| §4.7(e) | A maximum duration declared at the outset is not represented; only the review interval is | Gap, tractable |
 | NIM.4, NIM.5 | Operational procedures referenced by this Part | Drafted at `docs/manuals/operational/nim/NIM.4.md`, `NIM.5.md` |
-| CUR-N.1 | Definitions and Scope for the domain | To be drafted |
-| CUR-N.3 | Reserved | To be drafted |
+| CUR-N.1 | Definitions and Scope for the domain | Drafted |
+| CUR-N.3 | No subject assigned | Reserved |
 
 Note on §4.7(d) and the library. The thirty-day review interval and the maximum
 duration in §4.7(e) are the provisions most in need of enforcement and least
@@ -295,5 +296,10 @@ modelled. `libcur` has no notion of elapsed time in its evaluation path — by
 design, since determinism required removing the wall clock from everything that
 affects a transition. Enforcing a review interval needs a scheduled event
 generated outside the FSM and submitted as an ordinary event, which is
-tractable and is the clearest extension this Part suggests. Until then, the
-interval is a rule the corpus states and the library cannot check.
+tractable and is the clearest extension this Part suggests.
+
+That extension was later built, for CUR-H.7 §7.12(c)(3), as the obligation
+register in `cur_obligation.h`, and it serves §4.7(d) without change: the review
+is opened as an obligation with a due tick supplied by the caller, and a lapse
+withdraws support for the restriction. §4.7(e)'s maximum duration is still a rule
+the corpus states and the library does not check.

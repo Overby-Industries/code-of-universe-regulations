@@ -285,10 +285,10 @@ are substantive and are recorded here rather than made silently.
 | §2.1(c) | Cited by CUR-S §4.1(f) for the consent standard | Implemented |
 | §2.2 | Absolute prohibition; strict liability under §2.11(b)(3) | Implemented |
 | §2.8(e) | Corresponds to `FS_VITAL_CONTINUITY_DENIAL` | Implemented |
-| CUR-N.1 | Definitions and Scope for the Non-Human Cognitive Actors domain | To be drafted |
-| CUR-N.3 | Reserved | To be drafted |
-| CUR-N.4 | Accountability for Telepathic Invasion | To be drafted |
-| CUR-N.5 | Secret Coalitions and Human Collaborators | To be drafted |
+| CUR-N.1 | Definitions and Scope for the Non-Human Cognitive Actors domain | Drafted |
+| CUR-N.3 | No subject assigned | Reserved |
+| CUR-N.4 | Accountability for Telepathic Invasion | Drafted |
+| CUR-N.5 | Secret Coalitions and Human Collaborators | Drafted |
 | NIM.3, NIM.4, NIM.5, XIM.7, CHIM.1 | Operational manuals referenced by this Part | Drafted |
 
 `docs/manuals/NIM.md` and `docs/manuals/XIM.md` are this repository's
@@ -308,4 +308,12 @@ That scope is formally named on the RFAL side as well, not only inferable
 from this citation: RFAL's Enforcement Appendix §5.5, Operational Manuals,
 scopes the category and lists all six known instances alongside `TIM-N`.
 `TIM-N.1` and `TIM-N.5` were drafted first; `NIM.3`, `NIM.4`, `NIM.5`,
-`XIM.7`, and `CHIM.1` closed the queue in the same session.
+`XIM.7`, and `CHIM.1` closed the queue in the same session. `TIM-N.2`,
+`TIM-N.3`, `TIM-N.4`, `TIM-N.6`, and `TIM-N.7` were drafted afterwards, the
+first three without the outside contributors they name.
+
+That reference could not be confirmed on 2026-12-31. The Enforcement Appendix
+on both published RFAL branches, `main` and `develop`, ends Section 5 at §5.4.
+Either §5.5 was written and not published, or the citation ran ahead of it.
+The manuals do not depend on it: each rests on the CUR-N provision it cites.
+The reference stays as written until RFAL settles which.
