@@ -44,13 +44,8 @@ inside the fiction itself.
 
 ## A note on `CONTRIBUTING.md`
 
-`CONTRIBUTING.md` describes this process in earlier language — it refers to
-contributors as "Alliance citizens," names a `docs/CONSTITUTION.md` that
-does not exist at that path (the constitutional instrument is
-[`progressive-direct-democracy-constitution.md`](../progressive-direct-democracy-constitution.md)
-at the repository root), and points to a `historical_analysis` folder that
-is now [`history-lessons/`](../history-lessons). This folder is built to
-match what `CONTRIBUTING.md` promises functionally — a template, an active
-queue, an archive — using the terminology the rest of the repository has
-since settled on. `CONTRIBUTING.md`'s own stale references are worth fixing
-directly rather than worked around here.
+`CONTRIBUTING.md` describes this process in earlier language. Its links to the
+archive folder and to a `history-lessons` folder that no longer exists have been
+corrected. This folder is built to match what `CONTRIBUTING.md` promises
+functionally — a template, an active queue, an archive — using the terminology the
+rest of the repository has since settled on.

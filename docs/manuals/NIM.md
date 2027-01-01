@@ -3,7 +3,7 @@
 *What the Code says about your mind, in plain language.*
 
 - **Version:** 1.0.0-Draft
-- **Covers:** CUR-N.2, CUR-N.4, CUR-N.5
+- **Covers:** CUR-N.1, CUR-N.2, CUR-N.4, CUR-N.5
 - **Status:** Draft
 
 ---
@@ -19,6 +19,16 @@ it, and what happens if you're named as part of a coalition that concealed one.
 
 Every claim below carries its citation. Follow it if the answer matters — the
 Code says it more exactly than this does.
+
+**If you are in danger or in crisis, get help before you read on.** In the United States,
+call or text **988** at any time, or 911 if life is in danger. Elsewhere, call your local
+emergency number or crisis line. If you are having experiences that frighten you, see a
+doctor soon. You are entitled to be offered care early, accepting it never weakens a
+report, and nobody may advise you to delay it or to stop a medicine. *(CUR-N.1 §1.6(c))*
+
+The Code does not say that any particular non-human cognitive actor exists, and this manual
+cannot tell you what caused an experience you have had. It says how you are to be treated
+whatever the cause. *(CUR-N.1, Note on existence, §1.6(b))*
 
 ---
 
@@ -113,7 +123,8 @@ costs you nothing. *(CUR-N.4 §4.8(d))*
 
 **Reports are taken seriously, not screened for plausibility.** Nobody may
 dismiss a report because the conduct alleged sounds anomalous.
-*(CUR-N.2 §2.8(b))*
+*(CUR-N.2 §2.8(b))* Being taken seriously is not the same as having a cause
+confirmed. Only a determination does that, on evidence. *(CUR-N.1 §1.6(b))*
 
 ---
 
@@ -230,7 +241,18 @@ the Commonwealth recognises no emergency authority, in this or any matter.
 
 ---
 
-## 7. Where to look next
+## 7. If you are not human
+
+If you are a being that the other domains do not describe, you hold equal standing with every
+other recognised being, and your own mind has the same protection. Nobody may enter it out of
+curiosity, fear, or for security. *(CUR-N.1 §1.4)* You are answerable for what you did and never
+for what you are, what you could do, or what another of your kind did. *(CUR-N.1 §1.5)* If it is
+unclear which domain you belong to, you have the protection of each that might apply until that is
+settled. *(CUR-N.1 §1.3(b))*
+
+---
+
+## 8. Where to look next
 
 | Question | Provision |
 |---|---|

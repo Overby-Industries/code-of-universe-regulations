@@ -23,7 +23,7 @@ step-by-step procedure behind three specific mechanisms CUR-N.2 and CUR-N.4
 name and leave to be written elsewhere — the Ombuds intake channel, the
 accountability procedure, and the restraining-order petition. Where the two
 disagree, the CUR-N Parts govern and both manuals are wrong; see
-[`docs/manuals/NIM.md` §7](../../NIM.md#7-where-to-look-next) for the general
+[`docs/manuals/NIM.md` §8](../../NIM.md#8-where-to-look-next) for the general
 reading rule.
 
 **This manual does not restate CUR-N.4's substance.** CUR-N.4's own scope note
@@ -76,8 +76,8 @@ measure; `NIM.5` is the petition itself.
 
 ### 0.3 How this manual relates to TIM-N
 
-`TIM-N` is the reporting and crisis-response manual for telepathic invasion
-specifically, drafted first because CUR-N.2 cites it directly and because
+`TIM-N` is the reporting, support, and crisis-response manual for telepathic
+invasion specifically, drafted first because CUR-N.2 cites it directly and because
 crisis response could not wait on the rest of the domain's procedure being
 written. `NIM.3` does not replace `TIM-N.1` — a being reporting a telepathic
 invasion uses `TIM-N.1`, and `TIM-N.1` routes into the same Ombuds intake this
@@ -108,7 +108,7 @@ because they apply without change to every procedure in this manual:
 | What counts as an invasion, and what protects you regardless of who reports | CUR-N.2, or [`docs/manuals/NIM.md`](../../NIM.md) in plain language |
 | What a measure may never do to you | CUR-N.4 §4.6 |
 | How a secret coalition is different from ordinary belief or community | CUR-N.5 §5.2A |
-| How to report a telepathic invasion specifically, or respond to one in progress | [`TIM-N.1`](../tim-n/TIM-N.md), [`TIM-N.5`](../tim-n/TIM-N.5.md) |
+| How to report a telepathic invasion specifically, or respond to one in progress | [`TIM-N.1`](../tim-n/TIM-N.1.md), [`TIM-N.5`](../tim-n/TIM-N.5.md) |
 | How a protective action taken under §2.5 gets reviewed | [`XIM.7`](../xim/XIM.7.md) |
 | How a human collaborator discloses and seeks amnesty | [`CHIM.1`](../chim/CHIM.1.md) |
 

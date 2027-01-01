@@ -60,13 +60,20 @@ TITLE 1 - Fundamental Rights & Interior Sovereignty
 
 ---
 ## **4. File Structure**
+
+> The tree below is the structure planned in May 2026. The repository has since settled on domain
+> directories for titles (`titles/CUR-H/` and so on), and some directories shown here were never
+> created. [`README.md`](README.md) shows the structure as it is, and
+> [`titles/README.md`](titles/README.md) governs titles. Where this section differs from either, they
+> are right.
+
 The CUR repository uses the following **directory and file structure**:
 
 ```text
 code-of-universe-regulations/
 ├── CUR-FORMAT-GUIDE.md          # This file
 ├── README.md                    # Project overview
-├── LICENSE                      # License (Creative Commons BY-NC-SA 4.0)
+├── LICENSE                      # License (Creative Commons CC0 1.0)
 ├── CHANGELOG.md                 # Track updates
 ├── VERSION.md                   # Current version
 │

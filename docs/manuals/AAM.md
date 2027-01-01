@@ -4,7 +4,7 @@
 for one, in plain language.*
 
 - **Version:** 1.0.0-Draft
-- **Covers:** CUR-A.7
+- **Covers:** CUR-A.1, CUR-A.2, CUR-A.3, CUR-A.4, CUR-A.5, CUR-A.6, CUR-A.7, CUR-A.8, CUR-A.9
 - **Status:** Draft
 
 ---
@@ -21,11 +21,10 @@ animal in their care, and a being who serves — or might serve — as an animal
 advocate in a Commonwealth proceeding. If you are neither, §3 still tells you
 what protects any animal you interact with, regardless of your role.
 
-CUR-A currently consists of one drafted Part, CUR-A.7, covering cognitive
-harm, standing, and representation. Other Articles of the RFAL Animal Kingdom
-Bill of Rights are not yet given their own Parts; where this manual is silent,
-that silence reflects the corpus's own current state, not an absence of
-protection under RFAL.
+CUR-A has nine drafted Parts, one for each Article of the RFAL Animal Kingdom
+Bill of Rights. §1 through §4 explain what you meet most often: care, advocacy,
+and reporting. §5 covers the rest: necessity, habitat, food, species, young
+animals, and the end of an animal's life.
 
 ---
 
@@ -75,7 +74,21 @@ appropriate enrichment. *(CUR-A.7 §7.3(c))*
 
 **Young animals develop under conditions meeting their developmental needs** —
 maternal care, peer socialisation, play, gradual weaning. Separating them from
-their mothers early for human convenience is prohibited. *(CUR-A.7 §7.1(e))*
+their mothers early for human convenience is prohibited. *(CUR-A.7 §7.3(e),
+CUR-A.8 §8.4(a))*
+
+**Five things make up ordinary welfare**, for every animal and not for the average
+of a group: enough suitable food and water; shelter, space, and rest; protection
+from pain, injury, and disease, with prompt treatment; the ability to behave as its
+species does; and freedom from fear and chronic distress. *(CUR-A.3 §3.2)* If no
+published standard exists for a species, that permits nothing: these still apply
+directly, and no more animals of that species may be brought into care except to
+rescue or treat them. *(CUR-A.3 §3.4)*
+
+**If you can no longer cope, say so early.** Coming forward before an animal is
+harmed is not a breach, and your report is not the basis of a measure against you.
+Where the problem is food, treatment, or housing, help is offered before the animal
+is moved. *(CUR-A.3 §3.10)*
 
 **None of this is suspended by an emergency.** No characterisation of a
 condition as an outbreak, infestation, or crisis creates authority to do what
@@ -192,16 +205,67 @@ scheduling that doesn't wait for a complaint. *(CUR-A.7 §7.12(c))*
 
 ---
 
-## 5. Where to look next
+## 5. The rest of the domain, in brief
+
+**Suffering has to be necessary, and "necessary" is narrow.** Whoever causes it has
+to show a compelling interest, no less harmful alternative, suffering kept to the
+least possible, and independent review beforehand if it was planned. Convenience,
+tradition, entertainment, and cost are not compelling interests. *(CUR-A.1 §1.6,
+§1.7)* Some things necessity never justifies at all, including withholding food or
+water. *(CUR-A.1 §1.7(e))*
+
+**Severe confinement is prohibited outright**: crates an animal cannot turn around in,
+battery cages, veal crates, permanent tethering. Where they still exist, a plan with a
+completion date puts it right, and no new ones are made. *(CUR-A.3 §3.5)*
+
+**If you are changing land or habitat**, an assessment comes first. It looks at what
+happens to the animals living there and not only at population numbers. Habitat a
+threatened species depends on may not be destroyed. *(CUR-A.2 §2.3, §2.4)* Your home is
+not a violation because animals once lived where it stands. *(CUR-A.2 §2.8(b))*
+
+**If you eat or produce animal foods**, the Code regulates how animals are killed and
+for how much longer. It does not regulate what you eat, and no measure attaches to you
+for it. *(CUR-A.4 §4.1(d), §4.10(c))* Where a real alternative is available to the
+people of a region, killing for food there stops being necessary. *(CUR-A.4 §4.2)*
+Nobody goes without food because of that. *(CUR-A.4 §4.4)*
+
+**Culling is a last resort with three conditions**, and habitat and relocation come
+first. *(CUR-A.4 §4.5, §4.6)*
+
+**Killing for sport or trophy is prohibited.** Hunting for food is limited, and
+subsistence hunting by Indigenous peoples is protected and is theirs to govern.
+*(CUR-A.9 §9.3, §9.4, §9.5)* You may defend yourself or another from an animal that is
+attacking. *(CUR-A.9 §9.6)*
+
+**Young animals stay with their mothers** until they are ready. Separation is for the
+animal's own protection, recorded, and reviewed at least every seven days. *(CUR-A.8
+§8.3 to §8.5)*
+
+**Euthanasia is for an animal whose suffering cannot be relieved**, and a veterinary
+practitioner who has examined it decides that with you. Cost, lack of space, age, and
+inconvenience are not grounds. Where treatment exists that you cannot provide, the
+animal goes to someone who can. Keeping an animal alive in suffering that cannot be
+relieved is also a wrong to it. *(CUR-A.9 §9.7)*
+
+**Species are protected as well as animals.** Nobody may drive one to extinction,
+engineer one for convenience, or release a gene drive. *(CUR-A.6 §6.2, §6.3, §6.5)*
+
+**You are free to disagree with all of it.** No measure attaches to an opinion about
+animals. *(CUR-A.5 §5.7(d))*
+
+---
+
+## 6. Where to look next
 
 | Question | Provision |
 |---|---|
 | The exact words on any of the above | The cited section |
-| Why a provision is drafted as it is | Implementation Notes at the end of CUR-A.7 |
+| Why a provision is drafted as it is | Implementation Notes at the end of that Part |
+| Which Part covers what | CUR-A.1 §1.10 |
 | How to read a citation | [reading-cur.md](../reading-cur.md) |
 | How cognitive harm to an animal compares to psychological harm to a person | CUR-A.7 §7.4, and [HIM.md](HIM.md) §2 |
 | If a claimed divine or ritual authority is involved | CUR-A.7 §7.13, and [DIM.md](DIM.md) |
-| If the matter also concerns habitat or ecosystem integrity | CUR-A.7 §7.13, and [EHM.md](EHM.md) |
+| If the matter also concerns habitat or ecosystem integrity | CUR-A.2, and [EHM.md](EHM.md) |
 | What happens when more than one domain applies | [XIM.md](XIM.md) §2 |
 
 **If something in this manual does not match the Code, the Code is right.**

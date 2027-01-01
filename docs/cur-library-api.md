@@ -267,7 +267,7 @@ Bit flags; a row's whole mask must hold. Guards are pure predicates over
 | `REMEDIATION_VERIFIED` | remediation independently verified | PDDC §12.5(d)(1) |
 | `COURT_CERTIFIED` | Constitutional Court certified a forward path | PDDC §12.5(d) |
 | `LIFE_SUPPORT_MARGIN` | reserve clears the declared floor for every being present | CUR-E.2 §2.2(c)-(d) |
-| `ADVOCATE_CLEARED` | a named advocate cleared the disqualifications | CUR-A.7 §7.7; CUR-E.1 §1.6 |
+| `ADVOCATE_CLEARED` | a named advocate cleared the disqualifications | CUR-A.7 §7.7; CUR-E.1 §1.6; CUR-D.5 §5.5 |
 | `DETERMINATION_INDEPENDENT` | two named, distinct, disinterested parties determined death | CUR-H.5 §5.5A(c), §5.5A(f) |
 | `DEATH_INTERVAL_ELAPSED` | the observation interval elapsed with the being observed across it | CUR-H.5 §5.5A(d)-(e) |
 | `DECOMMISSION_NOTICE_ELAPSED` | the declared notice period elapsed with no contest pending | CUR-S.4 §4.3(a), (d) |
@@ -451,10 +451,10 @@ requires immediate entry on fault declaration. The fault handler does not
 consult `GOVERNANCE_PERMITTED` — a fault handler is not an ordinary transition.
 **Recommended:** add Protected Mode to STATE-002's permitted transitions.
 
-**9.3 — Orbital debris.** No CUR provision states a debris limit. The rule is
-real in the simulator, so `CUR-E.DEBRIS` carries the citation
-`PENDING — CUR-E Title on orbital debris not yet drafted` rather than being
-attributed to text that does not exist. **Recommended:** draft a CUR-E Title.
+**9.3 — Orbital debris. Resolved.** When the library was written no CUR provision
+stated a debris limit. The rule was real in the simulator, so it was carried as
+`CUR-E.DEBRIS` with a `PENDING` citation rather than being attributed to text that
+did not exist. CUR-E.7 has since been drafted, and the regulation is `CUR-E.7.1`.
 
 **9.4 — Zero-Waste Certification.** The "Overby Zero-Waste Certification
 Standard" appears nowhere in the corpus. `CERTIFIED` is grounded in Rights
@@ -618,6 +618,14 @@ Voided appointments are marked and kept, not deleted, for the reason CREF §15
 gives for `VS_OVERTURNED`: determinations reached with a disqualified advocate
 are voidable under §7.6(e), and finding them later needs the record intact.
 
+Two further domains use the same register without changing it. `ADOM_HUMAN_INCAPACITY`
+serves CUR-H.5 §5.7(g). `ADOM_DIVINE` serves CUR-D.5 §5.5, where the advocate speaks for
+a deity that does not communicate directly. Regulation `CUR-D.5.5` carries the
+requirement onto `EV_REPRESENTED_DETERMINATION` beside `CUR-A.7.7` and `CUR-E.1.6`. The
+declaration has no field for what the advocate believes, because §5.5(d) makes belief
+irrelevant to eligibility, and a field nobody may act on is a field that should not
+exist.
+
 **9.18 — There is no way to shorten the death interval, and that is the
 implementation.** CUR-H.5 §5.5A(e) makes the interval between a determination of
 death and an irreversible act unwaivable "for the convenience of any party, the
@@ -760,11 +768,11 @@ include/cur/
   cur_regulation.h       Regulation, RegulationSet, amendment types
   cur_event_log.h        append-only audit trail, OTF-1 export
   cur_capture_index.h    Capture Risk Index (FOUNDATION-003)
-  cur_advocate.h         advocates for voiceless interests (CUR-A §7.7, CUR-E §1.6)
+  cur_advocate.h         advocates for voiceless interests (CUR-A §7.7, CUR-E §1.6, CUR-H.5 §5.7(g), CUR-D.5 §5.5)
   cur_obligation.h       scheduled obligations + the built-in test
   cur_state_machine.h    the engine + ICURObserver
 src/                     one .cpp per header, minus cur.h
-tests/cur_tests.cpp      1193 checks, no external framework
+tests/cur_tests.cpp      1204 checks, no external framework
 CMakeLists.txt           standalone build
 SConscript               returns source nodes for an SCons consumer
 ```
@@ -797,7 +805,9 @@ The tests that matter are the constitutional ones. `tests/cur_tests.cpp` asserts
 - a lapsed `OBLIG_MEASURE_REVIEW` withdraws support the same way a lapsed
   `OBLIG_REVIEW_RESTRICTION` does
 - an `ADOM_HUMAN_INCAPACITY` advocate clears the identical disqualifications
-  as the other two domains
+  as the animal and environmental domains
+- an `ADOM_DIVINE` advocate clears them too, and cannot also act for the
+  institution whose conduct is in question
 - a Tier 3 system's own deployment refusal carries no measure; a documented
   welfare-consideration record and a reward-structure audit obligation both
   use existing generic machinery rather than new domain-specific mechanisms

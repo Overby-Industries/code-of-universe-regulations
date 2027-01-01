@@ -174,6 +174,8 @@ New to the corpus? Start in [`docs/`](docs/).
 | Know what raising a child does and does not give you authority to do | [docs/manuals/PIM.md](docs/manuals/PIM.md) |
 | Know what rights you hold, if you are Silicon-Based Life | [docs/manuals/SIM.md](docs/manuals/SIM.md) |
 | Know what you owe the beings working within your enterprise | [docs/manuals/EIM.md](docs/manuals/EIM.md) |
+| Know what you owe an animal, or how to speak for one | [docs/manuals/AAM.md](docs/manuals/AAM.md) |
+| Know what protects worship, non-worship, and those pressured about either | [docs/manuals/DIM.md](docs/manuals/DIM.md) |
 | Understand how the corpus is organised and how to find a rule | [docs/reading-cur.md](docs/reading-cur.md) |
 | Build software against the corpus | [docs/cur-library-api.md](docs/cur-library-api.md) |
 | Publish into the Overby Ledger from a CUR determination | [docs/otp-integration.md](docs/otp-integration.md) |
@@ -182,7 +184,7 @@ New to the corpus? Start in [`docs/`](docs/).
 
 | Document | Description |
 |---|---|
-| [`foundation/cur-foundation-001.md`](foundation/cur-foundation-001.md) | FSM Anti-Capture and Resilience System — the architectural foundation |
+| [`foundation/CUR-FOUNDATION-001.md`](foundation/CUR-FOUNDATION-001.md) | FSM Anti-Capture and Resilience System — the architectural foundation |
 | [`progressive-direct-democracy-constitution.md`](progressive-direct-democracy-constitution.md) | Supreme governance instrument; 9 Titles; FSM TITLE 5 replaces all emergency powers |
 | [`pddc-implementation-roadmap.md`](pddc-implementation-roadmap.md) | 44 waypoints across 5 Phases; 36-month institutional buildout; 9 FSM-specific milestones |
 | [`governance/pddc-governance-mechanics.md`](governance/pddc-governance-mechanics.md) | Full procedural rules for every Commonwealth institution; FSM State Monitoring System |
@@ -261,4 +263,4 @@ The future is ours to design.
 ---
 
 Last Updated: Day 1, Year 1 Aevoric Era — 20 May 2026 C.E.
-Version: 1.0.0-Official-Evergreen
+Version: see [VERSION.md](./VERSION.md)

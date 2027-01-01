@@ -26,9 +26,9 @@ over beings.
 
 CUR-E currently consists of three drafted Parts: CUR-E.1 (definitions,
 standing, and representation), CUR-E.2 (habitats, Earth, and extraterrestrial
-environments), and CUR-E.7 (orbital debris). Other Articles are not yet given
-their own Parts; where this manual is silent, that reflects the corpus's
-current state.
+environments), and CUR-E.7 (orbital debris). CUR-E.3 through CUR-E.6 are
+reserved and have no subject assigned. Where an alteration affects animals living
+in a habitat, CUR-A.2 applies as well, and [AAM.md](AAM.md) §5 explains it.
 
 ---
 
