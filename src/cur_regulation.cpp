@@ -438,13 +438,14 @@ RegulationSet RegulationSet::baseline() {
               .breach_class(FC_CLASS_III));
 
     // --- Representation of voiceless interests ------------------------------
-    // titles/CUR-A/cur-a-part-7.md §7.7 and titles/CUR-E/cur-e-part-1.md §1.6.
+    // titles/CUR-A/cur-a-part-7.md §7.7, titles/CUR-E/cur-e-part-1.md §1.6, and
+    // titles/CUR-D/cur-d-part-5.md §5.5.
     //
-    // Two regulations rather than one, because they belong to different domains
+    // Three regulations rather than one, because they belong to different domains
     // and a published finding should cite the section that governs it. They
     // compose by union onto the same event, which is the behaviour
     // RegulationSet documents: a determination on a represented interest has to
-    // satisfy both, and neither can loosen the other.
+    // satisfy all three, and none can loosen another.
     //
     // The guard carries the result of the disqualification check, not the check
     // itself. AdvocateRegistry::appoint() is where §7.7(c) and §1.6(c) bite,
@@ -464,6 +465,19 @@ RegulationSet RegulationSet::baseline() {
                      "standing requires a named advocate clear of the §1.6(c) "
                      "disqualifications")
               .with_citation("CUR-E.1 §1.6(a), §1.6(c)-(d)")
+              .applies_to(EV_REPRESENTED_DETERMINATION)
+              .requires_guards(guard::ADVOCATE_CLEARED)
+              .breach_class(FC_CLASS_II));
+
+    // titles/CUR-D/cur-d-part-5.md §5.5(a). The same guard on the same event,
+    // for the same reason as the two above, with one difference in why it
+    // matters: a deity that does not answer is not in default (§5.4(d)), so
+    // the advocate is the only party who will ever be heard on its side.
+    s.add(Regulation("CUR-D.5.5", DOMAIN_DEITY,
+                     "A determination concerning a deity that does not "
+                     "communicate directly requires a named advocate clear "
+                     "of the §5.5(c) disqualifications")
+              .with_citation("CUR-D.5 §5.5(a), §5.5(c)")
               .applies_to(EV_REPRESENTED_DETERMINATION)
               .requires_guards(guard::ADVOCATE_CLEARED)
               .breach_class(FC_CLASS_II));

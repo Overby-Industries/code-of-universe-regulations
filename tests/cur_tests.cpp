@@ -1337,6 +1337,67 @@ static void test_human_incapacity_advocate_same_disqualifications() {
     CHECK(!cur::AdvocateRegistry::confers_authority());
 }
 
+static void test_divine_advocate_same_disqualifications() {
+    TEST("an advocate for a deity clears the identical disqualifications, and "
+         "speaks for it without authority (CUR-D.5 §5.5)");
+
+    cur::EntityRegistry entities;
+    auto scholar = entities.register_entity("scholar-3", cur::EC_CIVIC);
+    auto deity = entities.register_entity("deity-of-the-river", cur::EC_CIVIC);
+    auto institution =
+        entities.register_entity("river-foundation", cur::EC_INSTITUTIONAL);
+
+    cur::AdvocateRegistry adv;
+
+    // §5.5(a): with no advocate, no determination proceeds. A deity's silence
+    // is not a default judgment against it (§5.4(d)).
+    CHECK(!adv.determination_permitted("PROC-D-1", deity));
+
+    cur::AdvocateDeclaration d;
+    d.advocate = scholar;
+    d.represented = deity;
+    d.domain = cur::ADOM_DIVINE;
+    d.proceeding_id = "PROC-D-1";
+
+    // §5.5(b): knowledge of the tradition, undeclared, is not knowledge.
+    CHECK_EQ(static_cast<int>(adv.appoint(d, entities, 1)),
+             static_cast<int>(cur::ADV_REFUSED_NO_EXPERTISE));
+    d.expertise_demonstrated = true;
+
+    // §5.5(c): funded by a party, or interested in the outcome.
+    d.dependent_on_party = true;
+    CHECK_EQ(static_cast<int>(adv.appoint(d, entities, 2)),
+             static_cast<int>(cur::ADV_REFUSED_DEPENDENT_ON_PARTY));
+    d.dependent_on_party = false;
+    d.interest_in_outcome = true;
+    CHECK_EQ(static_cast<int>(adv.appoint(d, entities, 3)),
+             static_cast<int>(cur::ADV_REFUSED_INTEREST_IN_OUTCOME));
+    d.interest_in_outcome = false;
+
+    // §5.5(c) again, checked and not declared: whoever acts for the
+    // institution whose conduct is in question cannot also speak for the deity
+    // it invokes. That is the conflict this domain is most exposed to.
+    adv.declare_party("PROC-D-1", institution);
+    adv.record_party_representation("PROC-D-1", scholar, institution);
+    CHECK_EQ(static_cast<int>(adv.appoint(d, entities, 4)),
+             static_cast<int>(cur::ADV_REFUSED_ADVERSE_REPRESENTATION));
+
+    // A different advocate, acting for nobody else, is appointed.
+    auto other = entities.register_entity("scholar-4", cur::EC_CIVIC);
+    d.advocate = other;
+    CHECK_EQ(static_cast<int>(adv.appoint(d, entities, 5)),
+             static_cast<int>(cur::ADV_APPOINTED));
+    CHECK(adv.determination_permitted("PROC-D-1", deity));
+    CHECK_EQ(adv.advocate_for("PROC-D-1", deity), other);
+
+    // §5.5(e): the advocate is not the deity's voice and gains no authority.
+    CHECK(!cur::AdvocateRegistry::confers_authority());
+
+    // The published string cites the Part that governs the appointment.
+    CHECK(std::string(cur::to_string(cur::ADOM_DIVINE)).find("CUR-D.5") !=
+          std::string::npos);
+}
+
 static void test_voided_appointment_is_marked_not_erased() {
     TEST("an appointment found in breach is voided and kept on the record "
          "(CUR-A §7.7(d), CREF §15)");
@@ -1428,6 +1489,7 @@ static void test_determination_needs_a_named_advocate() {
            cur::guard::ADVOCATE_CLEARED) != 0);
     CHECK(regs.find("CUR-A.7.7") != nullptr);
     CHECK(regs.find("CUR-E.1.6") != nullptr);
+    CHECK(regs.find("CUR-D.5.5") != nullptr);
     CHECK(regs.find("CUR-X.ADV") != nullptr);
 }
 
@@ -2432,6 +2494,7 @@ int main() {
     test_advocate_cannot_represent_both_sides();
     test_stewards_consulted_before_appointment();
     test_human_incapacity_advocate_same_disqualifications();
+    test_divine_advocate_same_disqualifications();
     test_voided_appointment_is_marked_not_erased();
     test_determination_needs_a_named_advocate();
     test_advocate_access_denial_is_a_fault();

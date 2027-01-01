@@ -312,16 +312,18 @@ correction of an upstream ambiguity.
 | §6.7(c) | Corresponds to `FS_UNREVIEWABLE_AUTHORITY`, declared by regulation `CUR-F002.FB004` | Implemented |
 | §6.8(d) | Corresponds to `guard::LICENSE_SUBJECT_ONLY` gating Axis C transitions, and to the `structural_forbidden` check that rejects a suspension whose subject is not an authorisation | Implemented |
 | §6.12 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by regulation `CUR-PDDC.12.6`. There is no emergency event type in the library | Implemented |
-| §6.3 | No corresponding regulation in the `libcur` baseline set. `DOMAIN_DEITY` currently carries no rules | Not modelled |
+| §6.3 | No corresponding regulation in the `libcur` baseline set. `DOMAIN_DEITY` carries one rule, `CUR-D.5.5` on advocates, and none on worship | Not modelled |
+| §6.8(g) | The appointment of an advocate before the merits corresponds to `ADOM_DIVINE` and regulation `CUR-D.5.5`; CUR-D.5 §5.5 states the terms | Implemented |
 | §6.7(a) | Evidentiary standards are adjudicative and out of scope for the FSM | Not modelled |
 | §6.8(f) | Attribution between divine directive and mortal implementation is a determination, not a transition guard | Not modelled |
-| CUR-D.1 | Definitions and Scope for the Deity domain, including the tier model of §6.9(g) in full | To be drafted |
-| CUR-D.2 through CUR-D.5 | Reserved for RFAL Articles 1 through 5 as free-standing Parts | To be drafted |
-| CUR-D.7 | Destructive Intervention, if §6.4 is later given its own Part | To be drafted |
+| CUR-D.1 | Definitions and Scope for the Deity domain, including the engagement model of §6.9(g) in full, and RFAL Articles 1 and 1.1 | Drafted |
+| CUR-D.2 through CUR-D.5 | RFAL Articles 2 through 5 as free-standing Parts | Drafted |
+| CUR-D.7 | Previously listed as Destructive Intervention, if §6.4 were later given its own Part. §6.4 states the rule in full, and CUR-D.1 §1.10(b) records that no separate Part is reserved for it | Closed, not needed |
 | DIM | Deities Information Manual, the operational layer referenced by §6.8(a) — `docs/manuals/DIM.md` | Drafted |
 
-Note on `libcur` and `DOMAIN_DEITY`. As with `DOMAIN_HUMAN`, the baseline
-regulation set carries no rules for this domain, and for the same reason: §6.3
+Note on `libcur` and `DOMAIN_DEITY`. The baseline regulation set carries no rule
+for this Part's prohibition, as it carries none for most of `DOMAIN_HUMAN`, and
+for the same reason: §6.3
 turns on whether worship was freely offered, which is not a property the FSM can
 observe. What the library does enforce is the structural consequence. The
 forbidden states listed above are reachable from no transition, which is where
@@ -337,5 +339,6 @@ CUR-N, which exists and is drafted. The acronym table also names this domain
 "Deity & Divine Accountability Regulations", which is the name adopted for the
 header of this Part, while the `titles/README.md` table uses the shorter "Deity".
 Neither is wrong, but the glossary is the registry a reader consults first and it
-is currently incomplete. Noted rather than changed, since amending the glossary
-is a corpus-wide edit and not a drafting one.
+was incomplete. It was noted here rather than changed, since amending the glossary
+is a corpus-wide edit and not a drafting one. `GLOSSARY.md` has since been brought
+up to date and lists all seven domains.
