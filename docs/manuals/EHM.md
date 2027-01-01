@@ -4,7 +4,7 @@
 responsible for an environment, in plain language.*
 
 - **Version:** 1.0.0-Draft
-- **Covers:** CUR-E.1, CUR-E.2, CUR-E.7
+- **Covers:** CUR-E.1, CUR-E.2, CUR-E.3, CUR-E.4, CUR-E.5, CUR-E.6, CUR-E.7
 - **Status:** Draft
 
 ---
@@ -24,11 +24,15 @@ never be used to do to you — which matters regardless of your role, because
 that limit is what keeps this whole domain from becoming a route to authority
 over beings.
 
-CUR-E currently consists of three drafted Parts: CUR-E.1 (definitions,
-standing, and representation), CUR-E.2 (habitats, Earth, and extraterrestrial
-environments), and CUR-E.7 (orbital debris). CUR-E.3 through CUR-E.6 are
-reserved and have no subject assigned. Where an alteration affects animals living
-in a habitat, CUR-A.2 applies as well, and [AAM.md](AAM.md) §5 explains it.
+If you grow plants or save seed, §6 is for you, and most of it is about what nobody may
+stop you doing. If you are a member of an Indigenous people, §8 sets out what others owe
+you. It was drafted without Indigenous peoples taking part, and it says so.
+
+CUR-E has seven drafted Parts: CUR-E.1 (definitions, standing, and representation), CUR-E.2
+(habitats, Earth, and extraterrestrial environments), CUR-E.3 (plant systems and seed),
+CUR-E.4 (functional integrity), CUR-E.5 (restoration), CUR-E.6 (Indigenous stewardship and
+consent), and CUR-E.7 (orbital debris). Where an alteration affects animals living in a
+habitat, CUR-A.2 applies as well, and [AAM.md](AAM.md) §5 explains it.
 
 ---
 
@@ -256,7 +260,75 @@ being made about something true.
 
 ---
 
-## 6. Where to look next
+## 6. If you grow, harvest, or clear plants
+
+**Farming, gardening, forestry, and eating plants are not restricted.** You don't need an
+assessment to harvest a field or a garden. *(CUR-E.3 §3.2, §3.5(c))* What's under the field is
+protected: its soil, its water, and the pollinators. *(CUR-E.3 §3.7)*
+
+**You may save, replant, swap, and give away seed from what you grow.** No contract, licence, or
+patent can take that away, and a term that tries is void. If someone else's variety blows into your
+field, they have no claim against you. *(CUR-E.3 §3.8(a)–(c))* The one limit is a named plant disease
+or invasive plant, on evidence, for as long as the risk lasts. *(CUR-E.3 §3.8(d))*
+
+**Seed engineered to be sterile, or to need the supplier's input to grow, may not be put into use.**
+Seedless fruit grown from cuttings and ordinary hybrids are not what this means. *(CUR-E.3 §3.9)*
+
+**Before you clear mature woodland, wetland, or anything that took generations to grow**, you need an
+independent assessment, a real look at alternatives, public notice, review if anyone objects, and a
+funded restoration plan. All of it comes before the decision. *(CUR-E.3 §3.4)*
+
+**Irreplaceable plants are not cleared for any reason.** If an ancient tree puts someone in danger, move
+the use, close the path, or brace it, and take only the least that removes the danger.
+*(CUR-E.3 §3.3)*
+
+---
+
+## 7. If you alter a system, or have damaged one
+
+**You can end a system without killing anything in it.** Cutting a migration route, holding back a river, or
+putting out every fire can do it, so these need the same process as clearing does. *(CUR-E.4 §4.2, §4.6)*
+
+**Your effect is added to everyone else's**, and measured against what the system was before any of it. Splitting
+a project into small pieces doesn't avoid that, and doing it on purpose is a violation. *(CUR-E.4 §4.7)*
+
+**If you run a dam, road, or other structure that was already there**, it isn't a violation for existing. You
+assess what it is still doing and reduce that when it is next renewed or rebuilt. Nothing that people depend on for
+water, power, or safety is removed until its replacement works, and nobody has to leave their home.
+*(CUR-E.4 §4.9)*
+
+**If you damaged it, you restore it, whether or not you were at fault.** Selling up doesn't end the duty.
+*(CUR-E.5 §5.2)* It is done when the system works again, shown by someone independent of you. Money spent and
+trees planted don't count as the measure. *(CUR-E.5 §5.4, §5.10)*
+
+**You can't pay for one place by improving another.** Offsets and credits meet no obligation here.
+*(CUR-E.5 §5.5)*
+
+**Nobody can be made to do restoration work as a punishment.** *(CUR-E.5 §5.11(d))*
+
+---
+
+## 8. Indigenous lands and sacred places
+
+**If you want to act on or near them, you ask first, and no means no.** Consent is needed for surveys,
+conservation, and restoration as well as for extraction, and for each stage separately.
+*(CUR-E.6 §6.5)* It comes from the people, through its own institutions, in the way it says to ask.
+*(CUR-E.6 §6.7)* Silence, turning up to a meeting, or missing your deadline is not consent.
+*(CUR-E.6 §6.6(f))*
+
+**If you are the people being asked**, you may refuse without giving reasons, and you may withdraw consent later.
+You lose no right or service for it, and nobody may keep asking until you agree. *(CUR-E.6 §6.8)* You don't have to
+prove that a place is sacred, or reveal what should not be told. *(CUR-E.6 §6.4, §6.9)* You may go on caring for and
+using the place by your own practice, including with fire. *(CUR-E.6 §6.3)*
+
+**A people living without contact is not approached**, not even to ask. *(CUR-E.6 §6.7(e))*
+
+**CUR-E.6 still needs Indigenous review.** No people or organisation has been consulted on it, and its
+Implementation Notes list what it is missing.
+
+---
+
+## 9. Where to look next
 
 | Question | Provision |
 |---|---|

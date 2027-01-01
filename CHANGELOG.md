@@ -20,6 +20,9 @@ does not move until a release.
 - **Deity domain completed against the RFAL Deity Bill:** CUR-D.1 Definitions, Scope, Engagement, and the
   Right to Exist; CUR-D.2 Non-Interference; CUR-D.3 Accurate Representation; CUR-D.4 Worship and
   Non-Worship; CUR-D.5 Due Process.
+- **Ecosystem domain completed against the RFAL Plant Life and Ecosystem Bills:** CUR-E.3 Plant Systems and
+  Seed; CUR-E.4 Functional Integrity, Connectivity, and Flow; CUR-E.5 Restoration; CUR-E.6 Indigenous
+  Stewardship and Consent, which still needs Indigenous review.
 - **CUR-N.1** Definitions and Scope for the Non-Human Cognitive Actors domain.
 - **TIM-N.2, TIM-N.3, TIM-N.4, TIM-N.6, TIM-N.7.** The first three are drafts that still need the outside
   contributors they name, none of whom has been consulted.
@@ -39,7 +42,7 @@ does not move until a release.
   says that it cannot identify a cause.
 - TIM-N.1 and TIM-N.5 tables that had lost their formatting are restored, with no words changed by the
   reformatting. TIM-N no longer carries a second copy of TIM-N.1.
-- AAM, DIM, and NIM cover the new Parts.
+- AAM, DIM, EHM, and NIM cover the new Parts.
 - `manuals/operational/` moved under `docs/manuals/operational/`.
 
 ### Fixed
@@ -49,8 +52,7 @@ does not move until a release.
 - Wrong citations: CUR-S.7 §7.9(b) to CUR-S.4 §4.10; PIM to CUR-D.6 §6.3 and CUR-H.2 §2.3; AAM to CUR-A.7
   §7.3(e); TIM-N.1 to a section of NIM that was never written.
 - Implementation Notes rows describing drafted Parts and built library features as outstanding.
-- CUR-D.7 closed as not needed. CUR-E.3 through CUR-E.6, CUR-N.3, and CUR-X.2 are marked reserved with no
-  subject.
+- CUR-D.7 closed as not needed. CUR-N.3 and CUR-X.2 are marked reserved with no subject.
 - RFAL Enforcement Appendix §5.5, cited by CUR-N.2 and the operational manuals, is recorded as not found on
   either published RFAL branch.
 - `GLOSSARY.md` acronym table, `CUR-FORMAT-GUIDE.md` licence line, and broken links in `README.md`,
@@ -161,7 +163,7 @@ correspondence table between the two lineages.
 
 | Version | Date | Summary |
 |---|---|---|
-| Unreleased | | Animal, Deity, Human, and Silicon domains completed against their RFAL bills; manuals |
+| Unreleased | | Animal, Deity, Ecosystem, Human, and Silicon domains completed against their RFAL bills; manuals |
 | 1.2.0-Official-Evergreen | 2026-07-27 | Accountability, coalition, animal, ecosystem, and enterprise titles |
 | 1.1.0-Official-Evergreen | 2026-07-27 | First titles; `libcur`; release tooling |
 | 1.0.0-Draft | 2026-05 | Initial CUR repository establishment |

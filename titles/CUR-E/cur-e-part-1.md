@@ -8,7 +8,7 @@
 - **Status:** Draft
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-011 (CEIF), CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-A.7, CUR-X.3
 - **Implements:** RFAL Ecosystem Bill of Rights v1.7.0; RFAL Plant Life Bill of Rights v1.7.0 (ecological standing model, Articles 4 and 7); RFAL Animal Kingdom Bill Article 2 and Article 6
-- **Referenced by:** CUR-X §3.7(b)(3), CUR-E.7 Implementation Notes, CUR-H.5 §5.7(g)
+- **Referenced by:** CUR-X §3.7(b)(3), CUR-E.3, CUR-E.4, CUR-E.5, CUR-E.6, CUR-E.7 Implementation Notes, CUR-H.5 §5.7(g)
 
 Foundation note. This Part was drafted before its upstream instrument existed.
 Every other CUR domain implements an RFAL bill of rights; this one had none,
@@ -290,7 +290,10 @@ about something true.
 | §1.5 | Standing is procedural and out of scope for the FSM | Not modelled |
 | §1.6(e) | The advocate's duty is substantive and has no structural expression | Not modelled |
 | CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Drafted |
-| CUR-E.3 through CUR-E.6 | No subject assigned. See the note on what no Part yet carries | Reserved |
+| CUR-E.3 | Plant systems and seed | Drafted |
+| CUR-E.4 | Functional integrity, connectivity, and flow | Drafted |
+| CUR-E.5 | Restoration | Drafted |
+| CUR-E.6 | Indigenous stewardship and consent | Drafted |
 | §1.2(d)-(e), §1.7(b)(5), §1.7(g)-(h) | Conformance amendments from the RFAL Ecosystem Bill; substantive rather than structural, no library representation | Not modelled |
 
 Note on §1.6 and CUR-A §7.7. Both Parts require an advocate to be free of
@@ -322,20 +325,19 @@ What remains unmodelled is §1.6(e), the content of the advocate's duty. The
 library represents that an eligible advocate was appointed and had access, not
 what they concluded.
 
-Note on what no Part yet carries. CUR-E.3 through CUR-E.6 have been reserved since
-this Part was first drafted, and no Part, manual, or source assigns any of them a
-subject. They are left reserved for that reason. Two RFAL bills nevertheless contain
-articles that this domain implements only in part, and the gap is recorded so that
-whoever assigns the subjects can see it:
+Note on CUR-E.3 through CUR-E.6. These numbers were reserved without a subject from
+when this Part was first drafted. An earlier version of this note listed the articles
+of two RFAL bills that the domain carried only in part, so that whoever assigned the
+subjects could see the gap. The subjects were assigned on 2026-12-31 from that list:
 
-| RFAL article | What CUR-E carries now | What no Part states operatively |
-|---|---|---|
-| Plant Life Bill Articles 2 and 3 | The ES scale at §1.4; extraction at CUR-E.2 §2.5 | Process before clearing an assessed plant system; gratuitous destruction |
-| Plant Life Bill Article 5 | Nothing | Continuity of lineage, seed sovereignty, and the prohibition on engineered sterility |
-| Ecosystem Bill Articles 2 and 3 | The definitions at §1.2(d) and §1.2(e) | A prohibition on severing connectivity or flow, and the process before material alteration outside extraction |
-| Ecosystem Bill Article 6 | Restoration at CUR-E.2 §2.6(e) | The rule that restoration elsewhere does not offset destruction |
-| Ecosystem Bill Article 7 | §1.6(b), §1.7(b)(4), §1.7(h) | The consent procedure itself |
+| RFAL article | Carried by |
+|---|---|
+| Plant Life Bill Articles 1 through 5, and 8 | CUR-E.3 |
+| Ecosystem Bill Articles 1 through 5 | CUR-E.4, with §1.2 and §1.8 of this Part |
+| Ecosystem Bill Article 6; Plant Life Bill Article 7 | CUR-E.5 |
+| Ecosystem Bill Article 7; Plant Life Bill Article 6 | CUR-E.6, with §1.6(b) and §1.7 of this Part |
+| Ecosystem Bill Articles 8 through 10 | This Part, §1.3, §1.5, §1.6, and §1.7 |
 
-CUR-E.1 §1.1(b) refers to "the RFAL Plant Life Bill and the Parts implementing it",
-and CUR-A.7 §7.1(b)(1) routes plant systems to this domain. At present those
-references reach the bill and this Part, and no dedicated Part.
+§1.1(e) says that CUR-E.7 is the drafted Part among those that follow. That was true when
+it was written. CUR-E.2 through CUR-E.7 are now all drafted, and the published text is left
+as it stands.
