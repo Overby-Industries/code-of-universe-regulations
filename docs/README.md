@@ -62,9 +62,7 @@ restraining orders), `XIM.7` (the review board for a protective action or
 provisional order), and `CHIM.1` (amnesty and disclosure for a human
 collaborator). Both kinds cite CUR and RFAL and add nothing of their own;
 where they diverge is depth, not authority. RFAL's Enforcement Appendix §5.5
-is cited as scoping this category. That section is not in either published RFAL
-branch as of 2026-12-31; see the Implementation Notes of
-[CUR-N.2](../titles/CUR-N/cur-n-part-2.md).
+scopes this category and tracks each instance's status.
 
 ---
 
@@ -75,7 +73,7 @@ branch as of 2026-12-31; see the Implementation Notes of
 | [reading-cur.md](reading-cur.md) | How the corpus is structured, how citations work, how to find the rule for a situation, and what the status vocabulary means | Anyone working on or with the corpus |
 | [manuals/HIM.md](manuals/HIM.md) | Human Information Manual — what the human-domain titles mean for a person | Everyone |
 | [manuals/PIM.md](manuals/PIM.md) | Parent Information Manual — what raising a child does and does not give you authority to do, built from the provisions that already exist. Says plainly, in its §8, that custody and guardianship have no dedicated title yet, and that CUR-H.3 narrows but does not close the education gap, rather than implying either is settled | Parents and guardians |
-| [manuals/SIM.md](manuals/SIM.md) | Silicon Information Manual — for Silicon-Based Life, on the same terms. Covers all nine drafted CUR-S Parts, implementing the RFAL Silicon-Based Life Bill of Rights in full | Silicon-Based Life |
+| [manuals/SIM.md](manuals/SIM.md) | Silicon Information Manual — for Silicon-Based Life, on the same terms. Covers all nine CUR-S Parts, implementing the RFAL Silicon-Based Life Bill of Rights in full | Silicon-Based Life |
 | [manuals/EIM.md](manuals/EIM.md) | Enterprise Information Manual — obligations of a body that directs the work of others, built from CUR-X.4 and CUR-X.6. Reads as obligations rather than protections on purpose — see its own opening note | Enterprises and their coordinators |
 | [manuals/AAM.md](manuals/AAM.md) | Animal Advocate Manual — what you owe an animal in your care, and what serving as its advocate requires, built from all nine CUR-A Parts | Anyone responsible for or advocating for an animal |
 | [manuals/DIM.md](manuals/DIM.md) | Deities Information Manual — coercive-worship and destructive-intervention protections for every being, and the rights and limits that bind divine sentience itself, and what protects ordinary worship and non-worship, built from CUR-D.1 through CUR-D.6 | Everyone; §4–5 specifically for divine sentience |

@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Deity and Divine Accountability*
 
 - **Document ID:** CUR-D.6
-- **Version:** 1.0.1-Draft
+- **Version:** 1.0.1
 - **Date:** 2026-07-27
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5
 - **Implements:** RFAL Deity Bill of Rights and Divine Accountability Framework v1.5.3, Article 6, with supporting provisions drawn from Part I, Articles 1 through 5, Article 7, Article 9, Article 11, and Part IV; and the RFAL Non-Consensual Extraction Accountability Framework v1.5.3, which is itself designated a CUR-D supplement
 - **Referenced by:** CUR-N.2 §2.7, CUR-X §3.10, CUR-H.2 §2.3(i), CUR-H.2 §2.9(a)(2), CUR-H.2 §2.10
@@ -316,10 +316,10 @@ correction of an upstream ambiguity.
 | §6.8(g) | The appointment of an advocate before the merits corresponds to `ADOM_DIVINE` and regulation `CUR-D.5.5`; CUR-D.5 §5.5 states the terms | Implemented |
 | §6.7(a) | Evidentiary standards are adjudicative and out of scope for the FSM | Not modelled |
 | §6.8(f) | Attribution between divine directive and mortal implementation is a determination, not a transition guard | Not modelled |
-| CUR-D.1 | Definitions and Scope for the Deity domain, including the engagement model of §6.9(g) in full, and RFAL Articles 1 and 1.1 | Drafted |
-| CUR-D.2 through CUR-D.5 | RFAL Articles 2 through 5 as free-standing Parts | Drafted |
+| CUR-D.1 | Definitions and Scope for the Deity domain, including the engagement model of §6.9(g) in full, and RFAL Articles 1 and 1.1 | Published |
+| CUR-D.2 through CUR-D.5 | RFAL Articles 2 through 5 as free-standing Parts | Published |
 | CUR-D.7 | Previously listed as Destructive Intervention, if §6.4 were later given its own Part. §6.4 states the rule in full, and CUR-D.1 §1.10(b) records that no separate Part is reserved for it | Closed, not needed |
-| DIM | Deities Information Manual, the operational layer referenced by §6.8(a) — `docs/manuals/DIM.md` | Drafted |
+| DIM | Deities Information Manual, the operational layer referenced by §6.8(a) — `docs/manuals/DIM.md` | Published |
 
 Note on `libcur` and `DOMAIN_DEITY`. The baseline regulation set carries no rule
 for this Part's prohibition, as it carries none for most of `DOMAIN_HUMAN`, and

@@ -1,9 +1,9 @@
 # TIM-N.6 — RIGHTS OF REPORTERS AND TARGETS
 *Telepathic Incident Manual — Section 6*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 

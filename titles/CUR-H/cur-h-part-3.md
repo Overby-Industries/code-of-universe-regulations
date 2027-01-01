@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Human*
 
 - **Document ID:** CUR-H.3
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-03
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §12.6, CUR-H.2, CUR-D.6, CUR-X.4
 - **Implements:** RFAL Human Bill of Rights v1.7.0 Article III (Right to Knowledge and Understanding), in full
 - **Referenced by:** PIM §8
@@ -267,4 +267,4 @@ resolve. PIM §8's remaining bullets stand, minus the one this Part narrows.
 | §3.6(c) | Corresponds to `ViolationStatus` and `supports_measure()`, and to institutional audit referral under `CUR-FOUNDATION-010`, both already Implemented for other Parts in this domain | Implemented |
 | §3.6(d) | Corresponds to the reasoning CUR-H.2 §2.8(f) already carries; no separate mechanism required | Implemented |
 | §3.7 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-H.1 | Definitions and Scope for the Human domain | Drafted |
+| CUR-H.1 | Definitions and Scope for the Human domain | Published |

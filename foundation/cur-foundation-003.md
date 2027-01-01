@@ -6,7 +6,7 @@
 - **Version:** 1.2.0-Official-Evergreen
 - **Authority Level:** Foundation Document
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, RIGHTS-FOR-ALL-LIFE.md
-- **Status:** Draft Official-Evergreen
+- **Status:** Official-Evergreen
 - **Applies To:** All Aevoric Commonwealth Governance Systems
 
 ## 1. Purpose

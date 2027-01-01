@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Cross-Domain*
 
 - **Document ID:** CUR-X.5
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-30
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-002, CUR-FOUNDATION-003, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC §12.7, CUR-H.5, CUR-H.6, CUR-H.7, CUR-A.7, CUR-E.1, CUR-N.5, CUR-X.3, CUR-X.4
 - **Implements:** PDDC §12.7(b)(4); CUR-FOUNDATION-010 transparency levels
 - **Referenced by:** Overby Transparency Protocol design record §4, `docs/otp-integration.md`
@@ -244,5 +244,5 @@ stating it is better than implying more.
 | §5.6(e) | Corresponds to `Entry::schema_version` in `otp_ledger.h`, carried on every entry and never reinterpreted under a later version | External, drafted |
 | §5.6(b), §5.6(f) | The amendment threshold and the independent concurrence are procedural; the library's amendment validator can enforce the first | Gap, tractable |
 | §5.7(d) | A consumer resolving corrections correctly cannot be enforced by the publisher; it is a constraint on consumers | Not modelled |
-| CUR-X.1 | Definitions and Scope for the Cross-Domain layer | Drafted |
+| CUR-X.1 | Definitions and Scope for the Cross-Domain layer | Published |
 | CUR-X.2 | No subject assigned, per CUR-X.1 §1.5 | Reserved |

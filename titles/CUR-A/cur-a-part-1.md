@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Animal*
 
 - **Document ID:** CUR-A.1
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §1.3, PDDC §12.6, CUR-A.7, CUR-E.1, CUR-X.3
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.7.0, Tier Model, Article 1 (Freedom from Unnecessary Suffering), and Shared Article A (Freedom from Gratuitous Harm); RFAL Tier Assessment Protocol v1.7.0
 - **Referenced by:** CUR-A.2, CUR-A.3, CUR-A.4, CUR-A.5, CUR-A.6, CUR-A.8, CUR-A.9; AAM

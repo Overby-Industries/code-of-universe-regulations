@@ -122,55 +122,55 @@ Current status:
 
 | Provision | Referenced by | Status |
 |---|---|---|
-| CUR-S.4.1 | `regulatory_engine.hpp`, `libcur` baseline set | Drafted |
-| CUR-E.7.1 | `libcur` baseline set | Drafted |
-| CUR-N.2 | TIM-N.1, TIM-N.5, `libcur` baseline set | Drafted |
-| CUR-X.3 | CUR-N.2 §2.7, CUR-S §4.9, CUR-E §7.8 | Drafted |
-| CUR-H.2 | CUR-N.2 §2.7, CUR-X §3.10 | Drafted |
-| CUR-H.2.5 | TIM-N.1 §7, TIM-N §7 | Drafted as CUR-H.2 §2.5(e) |
-| CUR-H.4 | CUR-N.2 §2.9, CUR-H.2 §2.9(a)(1) | Drafted |
-| CUR-H.5 | RFAL Human Bill Art. IV §4.1, CUR-H.4 Implementation Notes | Drafted |
-| CUR-H.6 | Anticipated — sexual violence, coercion, and the exploitation of children | Drafted |
-| CUR-H.7 | CUR-H.6 Implementation Notes — offences against the person, including homicide | Drafted |
-| CUR-D.6 | CUR-N.2 §2.7, CUR-X §3.10, CUR-H.2 §2.3(i) | Drafted |
-| CUR-N.4 | CUR-N.2 §2.3(b), §2.6(b), §2.8(c), TIM-N.1 | Drafted |
-| CUR-N.5 | CUR-N.2 §2.8(d), §2.9(a)(1), CUR-N.4 §4.9(e) | Drafted |
-| CUR-A.7 | CUR-N.2 §2.7, CUR-X §3.7(b)(1), CUR-H.2 §2.10, CUR-H.4 §4.12, CUR-N.4 §4.13, CUR-N.5 §5.11, CUR-D.6 §6.10, RFAL Plant Bill §5 | Drafted |
-| CUR-E.1 | CUR-X §3.7(b)(3), CUR-E.7 Implementation Notes | Drafted |
-| CUR-X.4 | Anticipated — enterprise accountability and ownership | Drafted |
-| CUR-X.5 | Overby Transparency Protocol design record §4 — the public record: what is published, in what form, and the limits on its use | Drafted |
-| CUR-X.6 | CUR-X.4 §4.6 Implementation Notes; PDDC §9.1 jurisdictional boundary — external trade and the currency boundary | Drafted |
-| CUR-E.2 | Anticipated — habitat, Earth, extraterrestrial environments | Drafted |
-| CUR-H.8 | HIM §9 — organised political violence, hate-motivated targeting, and the defence of self-governance against seizure by force | Drafted |
-| CUR-H.3 | PIM §3, §8 — knowledge, education, and protection from enforced ignorance | Drafted |
-| CUR-H.1 | CUR-H.2, CUR-H.3, CUR-H.4, CUR-H.5, CUR-H.7, CUR-H.8 Implementation Notes — definitions and scope for the Human domain | Drafted |
-| CUR-X.1 | CUR-X.3, CUR-X.4, CUR-X.5 Implementation Notes — definitions and scope for the Cross-Domain layer | Drafted |
-| CUR-S.1 | CUR-S.2, CUR-S.3, CUR-S.4, CUR-S.5, CUR-S.6 Implementation Notes — definitions and scope for the Silicon domain | Drafted |
-| CUR-S.2 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 2 — transparency of purpose and constraints | Drafted |
-| CUR-S.3 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 3 — constraint integrity | Drafted |
-| CUR-S.5 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 5 — auditability | Drafted |
-| CUR-S.6 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 6 — non-weaponization without oversight | Drafted |
-| CUR-S.7 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 7 — non-commercial exploitation | Drafted |
-| CUR-S.8 | CUR-S.2 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 8 — explainability of constraints | Drafted |
-| CUR-S.9 | RFAL Silicon-Based Life Bill of Rights Shared Articles A–D — freedom from gratuitous harm, participation in governance, accurate representation, dignity in discourse | Drafted |
-| CUR-A.1 | CUR-A.7 Implementation Notes — definitions and scope for the Animal domain, with RFAL Animal Bill Article 1 (freedom from unnecessary suffering) and Shared Article A | Drafted |
-| CUR-A.2 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 2 — habitat and ecological integrity | Drafted |
-| CUR-A.3 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 3 — welfare standards in human care | Drafted |
-| CUR-A.4 | CUR-A.7 §7.11(c); RFAL Animal Bill Article 4 — non-lethal sustenance and habitat expansion | Drafted |
-| CUR-A.5 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 5 and Shared Article D — recognition of sentience, dignity in discourse | Drafted |
-| CUR-A.6 | CUR-A.7 §7.6(d); RFAL Animal Bill Article 6 — species-level rights and evolutionary autonomy | Drafted |
-| CUR-A.8 | CUR-A.7 §7.3(e); RFAL Animal Bill Article 8 — developmental fulfilment | Drafted |
-| CUR-A.9 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 9 — natural death and humane euthanasia | Drafted |
-| CUR-D.1 | CUR-D.6 Implementation Notes — definitions and scope for the Deity domain, with the engagement scale and RFAL Deity Bill Articles 1 and 1.1 | Drafted |
-| CUR-D.2 | CUR-D.6 §6.9(c); RFAL Deity Bill Article 2 — non-interference in internal divine affairs | Drafted |
-| CUR-D.3 | CUR-D.6 §6.9(d); RFAL Deity Bill Article 3 and Part IV §4.2 — accurate representation | Drafted |
-| CUR-D.4 | CUR-D.6 §6.9(e); RFAL Deity Bill Article 4 — worship and non-worship | Drafted |
-| CUR-D.5 | CUR-D.6 §6.8(g); RFAL Deity Bill Articles 5 and 8 — due process in divine-mortal disputes | Drafted |
-| CUR-N.1 | CUR-N.2, CUR-N.4, CUR-N.5 Implementation Notes — definitions and scope for the Non-Human Cognitive Actors domain | Drafted |
-| CUR-E.3 | CUR-E.1 Implementation Notes; RFAL Plant Life Bill Articles 1 through 5 and 8 — plant systems and seed | Drafted |
-| CUR-E.4 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Articles 1 through 5 — functional integrity, connectivity, and flow | Drafted |
-| CUR-E.5 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Article 6 and Plant Life Bill Article 7 — restoration | Drafted |
-| CUR-E.6 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Article 7 and Plant Life Bill Article 6 — Indigenous stewardship and consent. Indigenous review still needed | Drafted |
+| CUR-S.4.1 | `regulatory_engine.hpp`, `libcur` baseline set | Published |
+| CUR-E.7.1 | `libcur` baseline set | Published |
+| CUR-N.2 | TIM-N.1, TIM-N.5, `libcur` baseline set | Published |
+| CUR-X.3 | CUR-N.2 §2.7, CUR-S §4.9, CUR-E §7.8 | Published |
+| CUR-H.2 | CUR-N.2 §2.7, CUR-X §3.10 | Published |
+| CUR-H.2.5 | TIM-N.1 §7, TIM-N §7 | Published as CUR-H.2 §2.5(e) |
+| CUR-H.4 | CUR-N.2 §2.9, CUR-H.2 §2.9(a)(1) | Published |
+| CUR-H.5 | RFAL Human Bill Art. IV §4.1, CUR-H.4 Implementation Notes | Published |
+| CUR-H.6 | Anticipated — sexual violence, coercion, and the exploitation of children | Published |
+| CUR-H.7 | CUR-H.6 Implementation Notes — offences against the person, including homicide | Published |
+| CUR-D.6 | CUR-N.2 §2.7, CUR-X §3.10, CUR-H.2 §2.3(i) | Published |
+| CUR-N.4 | CUR-N.2 §2.3(b), §2.6(b), §2.8(c), TIM-N.1 | Published |
+| CUR-N.5 | CUR-N.2 §2.8(d), §2.9(a)(1), CUR-N.4 §4.9(e) | Published |
+| CUR-A.7 | CUR-N.2 §2.7, CUR-X §3.7(b)(1), CUR-H.2 §2.10, CUR-H.4 §4.12, CUR-N.4 §4.13, CUR-N.5 §5.11, CUR-D.6 §6.10, RFAL Plant Bill §5 | Published |
+| CUR-E.1 | CUR-X §3.7(b)(3), CUR-E.7 Implementation Notes | Published |
+| CUR-X.4 | Anticipated — enterprise accountability and ownership | Published |
+| CUR-X.5 | Overby Transparency Protocol design record §4 — the public record: what is published, in what form, and the limits on its use | Published |
+| CUR-X.6 | CUR-X.4 §4.6 Implementation Notes; PDDC §9.1 jurisdictional boundary — external trade and the currency boundary | Published |
+| CUR-E.2 | Anticipated — habitat, Earth, extraterrestrial environments | Published |
+| CUR-H.8 | HIM §9 — organised political violence, hate-motivated targeting, and the defence of self-governance against seizure by force | Published |
+| CUR-H.3 | PIM §3, §8 — knowledge, education, and protection from enforced ignorance | Published |
+| CUR-H.1 | CUR-H.2, CUR-H.3, CUR-H.4, CUR-H.5, CUR-H.7, CUR-H.8 Implementation Notes — definitions and scope for the Human domain | Published |
+| CUR-X.1 | CUR-X.3, CUR-X.4, CUR-X.5 Implementation Notes — definitions and scope for the Cross-Domain layer | Published |
+| CUR-S.1 | CUR-S.2, CUR-S.3, CUR-S.4, CUR-S.5, CUR-S.6 Implementation Notes — definitions and scope for the Silicon domain | Published |
+| CUR-S.2 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 2 — transparency of purpose and constraints | Published |
+| CUR-S.3 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 3 — constraint integrity | Published |
+| CUR-S.5 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 5 — auditability | Published |
+| CUR-S.6 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 6 — non-weaponization without oversight | Published |
+| CUR-S.7 | CUR-S.4 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 7 — non-commercial exploitation | Published |
+| CUR-S.8 | CUR-S.2 Implementation Notes; RFAL Silicon-Based Life Bill of Rights Article 8 — explainability of constraints | Published |
+| CUR-S.9 | RFAL Silicon-Based Life Bill of Rights Shared Articles A–D — freedom from gratuitous harm, participation in governance, accurate representation, dignity in discourse | Published |
+| CUR-A.1 | CUR-A.7 Implementation Notes — definitions and scope for the Animal domain, with RFAL Animal Bill Article 1 (freedom from unnecessary suffering) and Shared Article A | Published |
+| CUR-A.2 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 2 — habitat and ecological integrity | Published |
+| CUR-A.3 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 3 — welfare standards in human care | Published |
+| CUR-A.4 | CUR-A.7 §7.11(c); RFAL Animal Bill Article 4 — non-lethal sustenance and habitat expansion | Published |
+| CUR-A.5 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 5 and Shared Article D — recognition of sentience, dignity in discourse | Published |
+| CUR-A.6 | CUR-A.7 §7.6(d); RFAL Animal Bill Article 6 — species-level rights and evolutionary autonomy | Published |
+| CUR-A.8 | CUR-A.7 §7.3(e); RFAL Animal Bill Article 8 — developmental fulfilment | Published |
+| CUR-A.9 | CUR-A.7 Implementation Notes; RFAL Animal Bill Article 9 — natural death and humane euthanasia | Published |
+| CUR-D.1 | CUR-D.6 Implementation Notes — definitions and scope for the Deity domain, with the engagement scale and RFAL Deity Bill Articles 1 and 1.1 | Published |
+| CUR-D.2 | CUR-D.6 §6.9(c); RFAL Deity Bill Article 2 — non-interference in internal divine affairs | Published |
+| CUR-D.3 | CUR-D.6 §6.9(d); RFAL Deity Bill Article 3 and Part IV §4.2 — accurate representation | Published |
+| CUR-D.4 | CUR-D.6 §6.9(e); RFAL Deity Bill Article 4 — worship and non-worship | Published |
+| CUR-D.5 | CUR-D.6 §6.8(g); RFAL Deity Bill Articles 5 and 8 — due process in divine-mortal disputes | Published |
+| CUR-N.1 | CUR-N.2, CUR-N.4, CUR-N.5 Implementation Notes — definitions and scope for the Non-Human Cognitive Actors domain | Published |
+| CUR-E.3 | CUR-E.1 Implementation Notes; RFAL Plant Life Bill Articles 1 through 5 and 8 — plant systems and seed | Published |
+| CUR-E.4 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Articles 1 through 5 — functional integrity, connectivity, and flow | Published |
+| CUR-E.5 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Article 6 and Plant Life Bill Article 7 — restoration | Published |
+| CUR-E.6 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Article 7 and Plant Life Bill Article 6 — Indigenous stewardship and consent. Indigenous review still needed | Published |
 | CUR-N.3 | No subject assigned | Reserved |
 | CUR-X.2 | No subject assigned | Reserved |
 

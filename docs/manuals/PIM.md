@@ -3,11 +3,11 @@
 *What the Code says about raising a child, and what it says a child already
 holds regardless of who is raising them.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-H.1, CUR-H.2, CUR-H.3, CUR-H.4, CUR-H.5, CUR-H.6 §6.5,
   CUR-D.6, and the parts of the Foundations that reach every being without
   qualification
-- **Status:** Draft
+- **Status:** Official
 
 ---
 

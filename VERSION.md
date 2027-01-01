@@ -9,6 +9,7 @@
   - Patch: Fixes, clarifications, small improvements
 - **Status Suffix**:
   - `-Official-Evergreen` → Stable, reviewed foundation
+  - No suffix → Official at its own document version, independent of the corpus release
   - `-Draft` → Work in progress
   - `-Proposal` → Under community review
 
@@ -24,13 +25,20 @@ documents carry the corpus version and move together on every release. They are
 `-Official-Evergreen`.
 
 **Document version.** Each title in `titles/` carries its own version tracking
-the drafting state of that Part — `CUR-N.2` is at `1.1.0-Draft` because it went
-through a conformance pass, while `CUR-H.2` is at `1.0.0-Draft` because it has
-been drafted once. These are `-Draft` and do not move on a corpus release. A
-title's version is a statement about that title, not about the corpus.
+the history of that Part — `CUR-N.2` is at `1.1.0` because it went through a
+conformance pass, while `CUR-H.2` is at `1.0.0` because it has been written
+once. Manuals and supporting documents that carry their own version follow the
+same rule. These have no suffix and do not move on a corpus release. A title's
+version is a statement about that title, not about the corpus.
 
 The two are distinguished by status suffix, which is what makes the release
-tooling safe to run.
+tooling safe to run. Giving a title the `-Official-Evergreen` suffix would let
+the next release overwrite its version, so an official title has none.
+
+All of these were `-Draft` until 2026-12-31, when the Lead Maintainer removed the
+marking. *Official* means adopted as the text in force. It does not mean that
+every review a document asks for has happened: where outside input is still
+needed, the document's status line says so. New work starts as `-Draft`.
 
 ## Bumping the version
 
@@ -47,7 +55,7 @@ applied manually. Use the script:
 It rewrites `-Official-Evergreen` version headers, the README badge, the corpus
 version line at the top of this file, and any document index version column,
 then reports every document it did not touch so that nothing is silently left
-behind. It does not touch `-Draft` documents, `build/`, or `CHANGELOG.md`. The
+behind. It does not touch documents without that suffix, `build/`, or `CHANGELOG.md`. The
 changelog is written by hand.
 
 One thing the script cannot reach is `CUR_CORPUS_VERSION` in

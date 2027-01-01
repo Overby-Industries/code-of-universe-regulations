@@ -1,9 +1,9 @@
 # CHIM.1 — AMNESTY AND DISCLOSURE PROCEDURE
 *Non-Human Cognitive Actors Domain — Human Collaborator Operational Manual, Section 1*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-07
-- **Status:** Proposed for inclusion in RFAL Operational Manuals
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 
@@ -22,7 +22,7 @@ re-deriving what every letter stands for.
 **This section is for human collaborators specifically.** CUR-N.2 §2.8(d)
 routes "human collaborators" to this section; CUR-N.5 §5.4 addresses "Human
 Collaborators" as its own subsection. `CUR-N.5 §5.1(b)(2)` defines
-Collaborator generically, for any being — but no drafted provision currently
+Collaborator generically, for any being — but no provision currently
 routes a *non-human* Collaborator's disclosure anywhere by name. That gap is
 stated here rather than papered over by assuming this section reaches further
 than it has been cited to.

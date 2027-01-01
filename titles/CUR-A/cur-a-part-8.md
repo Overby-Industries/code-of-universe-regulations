@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Animal*
 
 - **Document ID:** CUR-A.8
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), PDDC §12.6, CUR-A.1, CUR-A.3, CUR-A.7
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.7.0, Article 8 (Developmental Fulfillment)
 - **Referenced by:** CUR-A.1 §1.10, AAM

@@ -4,7 +4,7 @@
 it, and what happens once you file — CREF and the Constitutional Court's
 own mechanics, read together for the first time.*
 
-- **Status:** Draft
+- **Status:** Official
 - **Sources:** `foundation/cur-foundation-012.md` (CREF), `governance/pddc-governance-mechanics.md`,
   `titles/CUR-X/cur-x-part-3.md`, `titles/CUR-X/cur-x-part-1.md`
 

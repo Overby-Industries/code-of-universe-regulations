@@ -3,7 +3,7 @@
 *Every audit mechanism in the Aevoric Commonwealth — what triggers one, who
 conducts it, and where it's published — gathered by function.*
 
-- **Status:** Draft
+- **Status:** Official
 - **Sources:** `foundation/cur-foundation-010.md` (CTAF), `governance/pddc-governance-mechanics.md`,
   `pddc-treasury-and-funding.md`, `foundation/cur-foundation-012.md` (CREF)
 

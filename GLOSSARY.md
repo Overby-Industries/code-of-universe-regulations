@@ -1,7 +1,7 @@
 # Glossary of Defined Terms
 
 **Code of Universe Regulations (CUR)**
-**Version:** 1.0.0-Draft
+**Version:** 1.0.0
 **Date:** May 2026
 
 ---

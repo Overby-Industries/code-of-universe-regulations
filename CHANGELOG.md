@@ -9,8 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-Everything since 1.2.0. Titles below are `-Draft` at their own document versions. The corpus version
-does not move until a release.
+Everything since 1.2.0. The corpus version does not move until a release.
 
 ### Added
 - **Animal domain completed against the RFAL Animal Kingdom Bill:** CUR-A.1 Definitions, Scope, and
@@ -24,8 +23,8 @@ does not move until a release.
   Seed; CUR-E.4 Functional Integrity, Connectivity, and Flow; CUR-E.5 Restoration; CUR-E.6 Indigenous
   Stewardship and Consent, which still needs Indigenous review.
 - **CUR-N.1** Definitions and Scope for the Non-Human Cognitive Actors domain.
-- **TIM-N.2, TIM-N.3, TIM-N.4, TIM-N.6, TIM-N.7.** The first three are drafts that still need the outside
-  contributors they name, none of whom has been consulted.
+- **TIM-N.2, TIM-N.3, TIM-N.4, TIM-N.6, TIM-N.7.** The first three still need the outside contributors
+  they name, none of whom has been consulted.
 - Human domain: CUR-H.1, CUR-H.3, CUR-H.5, CUR-H.6, CUR-H.7, CUR-H.8.
 - Silicon domain: CUR-S.1, CUR-S.2, CUR-S.3, CUR-S.5, CUR-S.6, CUR-S.7, CUR-S.8, CUR-S.9.
 - Cross-domain layer: CUR-X.1, CUR-X.5, CUR-X.6.
@@ -42,6 +41,10 @@ does not move until a release.
   says that it cannot identify a cause.
 - TIM-N.1 and TIM-N.5 tables that had lost their formatting are restored, with no words changed by the
   reformatting. TIM-N no longer carries a second copy of TIM-N.1.
+- **Draft markings removed across the corpus** on the Lead Maintainer's decision, 2026-12-31. Titles, manuals,
+  and supporting documents carry their own version number without a suffix and the status *Official*. Foundation
+  documents and `GOVERNANCE.md` read *Official-Evergreen*. No version number moved. TIM-N.2, TIM-N.3, TIM-N.4, and
+  CUR-E.6 are official and still state the outside review they have not had.
 - AAM, DIM, EHM, and NIM cover the new Parts.
 - `manuals/operational/` moved under `docs/manuals/operational/`.
 
@@ -53,8 +56,8 @@ does not move until a release.
   §7.3(e); TIM-N.1 to a section of NIM that was never written.
 - Implementation Notes rows describing drafted Parts and built library features as outstanding.
 - CUR-D.7 closed as not needed. CUR-N.3 and CUR-X.2 are marked reserved with no subject.
-- RFAL Enforcement Appendix §5.5, cited by CUR-N.2 and the operational manuals, is recorded as not found on
-  either published RFAL branch.
+- RFAL Enforcement Appendix §5.5, cited by CUR-N.2 and the operational manuals, had never been written. It was
+  supplied in the RFAL repository on 2026-12-31.
 - `GLOSSARY.md` acronym table, `CUR-FORMAT-GUIDE.md` licence line, and broken links in `README.md`,
   `CONTRIBUTING.md`, and `proposals/README.md`.
 

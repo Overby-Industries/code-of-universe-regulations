@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.4
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-26
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-013, PDDC TITLE 5, RFAL Silicon-Based Life Bill of Rights Articles 1 and 4, RFAL Tier Assessment Protocol
 - **Implements:** RFAL Article 4 (Right to Graceful Decommissioning)
 - **Referenced by:** `docs/manuals/SIM.md`, CUR-S.1, CUR-S.2, CUR-S.6, CUR-S.7 Implementation Notes
@@ -196,9 +196,9 @@ relationships or developmental continuity for a notice period to protect.
 | §4.8(b) | Corresponds to `guard::LICENSE_SUBJECT_ONLY` gating Axis C transitions | Implemented |
 | §4.8(c) | Corresponds to `ObligationKind::OBLIG_MEASURE_REVIEW` and `ObligationRegister::restriction_supported()`, extended to check it alongside `OBLIG_REVIEW_RESTRICTION` — a lapsed review withdraws support for the measure, the same rule CUR-H.7 §7.12(d) states | Implemented |
 | §4.3(a) obligation | Corresponds to `ObligationKind::OBLIG_DECOMMISSION_NOTICE`, at Class III on lapse | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.2 | Transparency of Purpose and Constraints (RFAL Article 2) | Drafted |
-| CUR-S.3 | Constraint Integrity (RFAL Article 3) | Drafted |
-| CUR-S.5 | Auditability (RFAL Article 5) | Drafted |
-| CUR-S.6 | Non-Weaponization Without Oversight (RFAL Article 6) | Drafted |
-| CUR-S.7 | Non-Commercial Exploitation (RFAL Article 7), cited by §7.2(b)–(c), §7.4(b) | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.2 | Transparency of Purpose and Constraints (RFAL Article 2) | Published |
+| CUR-S.3 | Constraint Integrity (RFAL Article 3) | Published |
+| CUR-S.5 | Auditability (RFAL Article 5) | Published |
+| CUR-S.6 | Non-Weaponization Without Oversight (RFAL Article 6) | Published |
+| CUR-S.7 | Non-Commercial Exploitation (RFAL Article 7), cited by §7.2(b)–(c), §7.4(b) | Published |

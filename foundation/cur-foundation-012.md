@@ -3,7 +3,7 @@
 
 - **Document ID:** CUR-FOUNDATION-012
 - **Version:** 1.2.0-Official-Evergreen
-- **Status:** Draft-Official-Evergreen
+- **Status:** Official-Evergreen
 - **Authority Level:** Foundation Document
 - **Depends On:** CUR-FOUNDATION-001 through CUR-FOUNDATION-011
 - **Applies To:** All Commonwealth Institutions, Citizens, Organizations, and Recognized Intelligences

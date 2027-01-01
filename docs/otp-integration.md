@@ -4,9 +4,9 @@
 satisfied in `transparency-protocol`.*
 
 - **CUR corpus version:** 1.2.0-Official-Evergreen
-- **CUR-X.5 version:** 1.0.0-Draft
+- **CUR-X.5 version:** 1.0.0
 - **OTP library version:** 1.0.0 (`transparency-protocol`, Apache 2.0)
-- **Status:** Draft
+- **Status:** Official
 
 ---
 

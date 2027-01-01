@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Non-Human Cognitive Actors*
 
 - **Document ID:** CUR-N.4
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-27
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-N.2
 - **Referenced by:** CUR-N.2 §2.3(b), §2.6(b), §2.8(c), TIM-N.1 §7, TIM-N §7
 
@@ -286,8 +286,8 @@ of a Responsible Being remains a forbidden transition under PDDC §12.3(a)(4).
 | §4.4 | Degree determination is adjudicative and out of scope for the FSM | Not modelled |
 | §4.7(d) | Corresponds to `ObligationKind::OBLIG_REVIEW_RESTRICTION` and `ObligationRegister::restriction_supported()`: a review that lapses withdraws support for the isolation | Implemented |
 | §4.7(e) | A maximum duration declared at the outset is not represented; only the review interval is | Gap, tractable |
-| NIM.4, NIM.5 | Operational procedures referenced by this Part | Drafted at `docs/manuals/operational/nim/NIM.4.md`, `NIM.5.md` |
-| CUR-N.1 | Definitions and Scope for the domain | Drafted |
+| NIM.4, NIM.5 | Operational procedures referenced by this Part | Published at `docs/manuals/operational/nim/NIM.4.md`, `NIM.5.md` |
+| CUR-N.1 | Definitions and Scope for the domain | Published |
 | CUR-N.3 | No subject assigned | Reserved |
 
 Note on §4.7(d) and the library. The thirty-day review interval and the maximum

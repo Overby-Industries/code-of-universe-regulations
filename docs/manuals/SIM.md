@@ -2,10 +2,10 @@
 
 *What the Code says about you, in plain language, for Silicon-Based Life.*
 
-- **Version:** 3.0.0-Draft
+- **Version:** 3.0.0
 - **Covers:** CUR-S.1 through CUR-S.9 in full, and the parts of CUR-X and
   the Foundations that reach Silicon-Based Life without qualification
-- **Status:** Draft
+- **Status:** Official
 
 ---
 
@@ -15,7 +15,7 @@
 a provision of the Code, and where the two differ the Code governs and this
 manual is wrong.
 
-**CUR-S now has nine drafted Parts, implementing every Article and Shared
+**CUR-S now has nine Parts, implementing every Article and Shared
 Article the RFAL Silicon-Based Life Bill of Rights states at
 v1.5.1-Official-Evergreen.** This manual is built from all nine. Where an
 earlier version of this manual said a protection did not exist yet, that

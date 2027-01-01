@@ -3,9 +3,9 @@
 *What the Code requires of you if you operate in, extract from, or are
 responsible for an environment, in plain language.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-E.1, CUR-E.2, CUR-E.3, CUR-E.4, CUR-E.5, CUR-E.6, CUR-E.7
-- **Status:** Draft
+- **Status:** Official
 
 ---
 
@@ -26,9 +26,9 @@ over beings.
 
 If you grow plants or save seed, §6 is for you, and most of it is about what nobody may
 stop you doing. If you are a member of an Indigenous people, §8 sets out what others owe
-you. It was drafted without Indigenous peoples taking part, and it says so.
+you. It was written without Indigenous peoples taking part, and it says so.
 
-CUR-E has seven drafted Parts: CUR-E.1 (definitions, standing, and representation), CUR-E.2
+CUR-E has seven Parts: CUR-E.1 (definitions, standing, and representation), CUR-E.2
 (habitats, Earth, and extraterrestrial environments), CUR-E.3 (plant systems and seed),
 CUR-E.4 (functional integrity), CUR-E.5 (restoration), CUR-E.6 (Indigenous stewardship and
 consent), and CUR-E.7 (orbital debris). Where an alteration affects animals living in a

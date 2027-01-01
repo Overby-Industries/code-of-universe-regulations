@@ -4,7 +4,7 @@
 CUR-X.6's currency boundary and the Treasury's own external-revenue rules,
 read together.*
 
-- **Status:** Draft
+- **Status:** Official
 - **Sources:** `titles/CUR-X/cur-x-part-6.md`, `pddc-treasury-and-funding.md` §4.2–§4.3, §13
 
 ## Why this file exists

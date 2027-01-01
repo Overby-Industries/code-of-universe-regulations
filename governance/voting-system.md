@@ -3,7 +3,7 @@
 *Every voting mechanism in the Aevoric Commonwealth, gathered by body, with
 citations back to the instrument that actually governs it.*
 
-- **Status:** Draft
+- **Status:** Official
 - **Sources:** `PDDC-GOVERNANCE-MECHANICS.md`, `PDDC-TREASURY-AND-FUNDING.md`,
   `progressive-direct-democracy-constitution.md`, `PDDC-AMENDMENT-AND-SAFEGUARDS.md`
 

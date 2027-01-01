@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Animal*
 
 - **Document ID:** CUR-A.9
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC §12.6, CUR-A.1, CUR-A.3, CUR-A.4, CUR-A.7, CUR-E.1
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.7.0, Article 9 (Right to Natural Death or Humane Euthanasia)
 - **Referenced by:** CUR-A.1, CUR-A.3, CUR-A.4, AAM

@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Ecosystem and Environment*
 
 - **Document ID:** CUR-E.6
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft. Indigenous review still needed, see Implementation Notes
+- **Status:** Official. Indigenous review still needed, see Implementation Notes
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC §12.6, CUR-E.1, CUR-E.2, CUR-H.2, CUR-N.2, CUR-X.3
 - **Implements:** RFAL Ecosystem Bill of Rights v1.7.0, Article 7; RFAL Plant Life Bill of Rights v1.7.0, Article 6; RFAL Human Bill §5.4(3); RFAL Declaration of Cognitive Sovereignty v1.7.0 (the standard of consent)
 - **Referenced by:** CUR-E.3, CUR-E.4, CUR-E.5, EHM
@@ -17,8 +17,8 @@ follows when the answer is no. This Part does.
 
 Note on authorship. No Indigenous people, nation, or organisation has been consulted in
 drafting this Part. It is a statement of what others must do and must not do. It is not a
-statement of any people's law, and it should not be adopted until peoples it would affect have
-had the opportunity to change it.
+statement of any people's law. Peoples it would affect have not yet had the opportunity to change
+it, and its official status does not stand in for theirs. It stays open to amendment by them.
 
 ## PART 6 - INDIGENOUS STEWARDSHIP AND CONSENT
 

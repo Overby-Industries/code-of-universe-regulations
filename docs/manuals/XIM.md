@@ -3,9 +3,9 @@
 *What happens when more than one domain applies to you, and what's published
 about you either way, in plain language.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-X.1, CUR-X.3, CUR-X.5
-- **Status:** Draft
+- **Status:** Official
 
 ---
 

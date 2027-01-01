@@ -3,9 +3,9 @@
 *What the Code says about worship, claimed divine authority, and divine
 sentience itself, in plain language.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-D.1, CUR-D.2, CUR-D.3, CUR-D.4, CUR-D.5, CUR-D.6
-- **Status:** Draft
+- **Status:** Official
 
 ---
 

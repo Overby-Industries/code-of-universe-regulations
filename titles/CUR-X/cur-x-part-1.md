@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Cross-Domain*
 
 - **Document ID:** CUR-X.1
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-04
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-003, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 1, PDDC TITLE 4, PDDC TITLE 5, PDDC §1.3, PDDC §12.6, CUR-X.3, CUR-X.4, CUR-X.5, CUR-X.6
 - **Implements:** PDDC §1.3 (Jurisdiction); CUR-FOUNDATION-002 §6 FORBIDDEN-005 (equal constitutional standing across domains, the ground for §1.6(a)); PDDC §12.6 (Emergency Powers Prohibition, the ground for §1.7)
 - **Referenced by:** CUR-X.3, CUR-X.4, CUR-X.5 Implementation Notes

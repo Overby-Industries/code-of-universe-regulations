@@ -23,7 +23,7 @@
         actually said at the time. Moving their version numbers forward would
         make the archive lie about its own contents.
       - Anything with a status suffix other than -Official-Evergreen. CUR titles
-        carry their own -Draft versions that track the drafting state of an
+        carry their own versions, with no suffix, that track the history of an
         individual Part and have nothing to do with the corpus release. Bumping
         those would destroy real information.
       - CHANGELOG.md, which is written by hand because it has to be.
@@ -81,7 +81,7 @@ function Write-IfChanged([string]$Path, [string]$Original, [string]$New, [string
 # --- 1. Document version headers ------------------------------------------
 # Matches "**Version:** 1.5.1-Official-Evergreen" and the list-item form
 # "- **Version:** 1.5.1-Official-Evergreen". Only -Official-Evergreen is
-# touched; see the note above on why -Draft is left alone.
+# touched; see the note above on why title versions are left alone.
 $versionPattern = '(?m)^(?<lead>[-*]\s*)?\*\*Version:\*\*\s*(?<ver>\d+\.\d+\.\d+)-Official-Evergreen\s*$'
 
 Get-ChildItem -Path $Root -Filter *.md -Recurse -File |

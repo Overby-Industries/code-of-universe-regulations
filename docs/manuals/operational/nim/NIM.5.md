@@ -1,9 +1,9 @@
 # NIM.5 — TELEPATHIC RESTRAINING ORDER PETITION
 *Non-Human Cognitive Actor Operational Manual — Section 5*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-07
-- **Status:** Proposed for inclusion in RFAL Operational Manuals
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 

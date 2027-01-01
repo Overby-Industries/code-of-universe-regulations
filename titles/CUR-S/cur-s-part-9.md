@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.9
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-002, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, CUR-S.1, CUR-S.2, CUR-X.3
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Shared Articles A (Freedom from Gratuitous Harm), B (Participation in Governance), C (Accurate Representation), and D (Dignity in Discourse), for this domain
 
@@ -171,6 +171,6 @@ before.
 | §9.3(c) | Corresponds to `AdvocateRegistry`, already `Implemented` for CUR-A §7.7 and CUR-E §1.6 | Implemented |
 | §9.6 | Corresponds to `supports_measure()`: only a confirmed determination carries a measure | Implemented |
 | §9.7 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.2 | Transparency of Purpose and Constraints, distinguished from §9.4 at §9.4(c) | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.2 | Transparency of Purpose and Constraints, distinguished from §9.4 at §9.4(c) | Published |
 | §9.2(a), §9.4(a), §9.5(a) | Gratuitous harm, misrepresentation, and discourse are adjudicative fact patterns assessed case by case; none is a transition a guard evaluates | Not modelled |

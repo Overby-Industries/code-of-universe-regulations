@@ -1,15 +1,15 @@
 # TIM-N.4 — DOCUMENTATION STANDARDS FOR EVIDENCE
 *Telepathic Incident Manual — Section 4*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft. Outside input still needed, see §4.11
+- **Status:** Official. Outside input still needed, see §4.11
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 
 Target Directory: `/docs/manuals/operational/tim-n/TIM-N.4.md`
 
-> **This draft is incomplete, and it says where.** This section was always meant to
+> **This section is incomplete, and it says where.** This section was always meant to
 > be developed with experts in evidentiary standards and with survivors. None of them
 > has been consulted yet. It states a careful minimum that follows from the Code, and
 > it has not been tested in any proceeding.

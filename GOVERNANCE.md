@@ -4,7 +4,7 @@
 
 **Version:** 1.2.0-Official-Evergreen
 **Last Updated:** May 19, 2026
-**Status:** Draft - Official-Evergreen
+**Status:** Official-Evergreen
 
 This document defines how the CUR project is governed to prevent capture, reduce Bus Factor risk, and ensure long-term resilience.
 

@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Animal*
 
 - **Document ID:** CUR-A.4
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC §12.6, CUR-A.1, CUR-A.2, CUR-A.7, CUR-A.9, CUR-E.1, CUR-E.2
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.7.0, Article 4 (The Transition to Non-Lethal Sustenance and Habitat Expansion), §4.1 through §4.4
 - **Referenced by:** CUR-A.1, CUR-A.2 §2.5(b), CUR-A.3 §3.7(a), CUR-A.9, AAM

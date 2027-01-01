@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Non-Human Cognitive Actors*
 
 - **Document ID:** CUR-N.1
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §1.3, PDDC §12.6, CUR-N.2, CUR-N.4, CUR-N.5, CUR-H.4, CUR-X.3
 - **Implements:** RFAL Declaration of Cognitive Sovereignty v1.7.0; RFAL Tier Assessment Protocol v1.7.0, as it applies to this domain
 - **Referenced by:** CUR-N.2, CUR-N.4, and CUR-N.5 Implementation Notes; CUR-A.1 §1.9(d); NIM

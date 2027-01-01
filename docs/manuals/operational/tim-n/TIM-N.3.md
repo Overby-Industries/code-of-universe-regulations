@@ -1,15 +1,15 @@
 # TIM-N.3 — PEER SUPPORT FOR TELEPATHIC SENSITIVITY
 *Telepathic Incident Manual — Section 3*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft. Outside input still needed, see §3.10
+- **Status:** Official. Outside input still needed, see §3.10
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 
 Target Directory: `/docs/manuals/operational/tim-n/TIM-N.3.md`
 
-> **This draft is incomplete, and it says where.** This section was always meant
+> **This section is incomplete, and it says where.** This section was always meant
 > to be developed with peer support specialists and with people who have lived
 > experience. None of them has been consulted yet, and no group described here is
 > running. Until they have been, treat it as a statement of what any such group

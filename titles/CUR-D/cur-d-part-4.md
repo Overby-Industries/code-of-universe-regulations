@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Deity and Divine Accountability*
 
 - **Document ID:** CUR-D.4
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC §12.6, CUR-D.1, CUR-D.5, CUR-D.6, CUR-H.2, CUR-H.5, CUR-N.2
 - **Implements:** RFAL Deity Bill of Rights and Divine Accountability Framework v1.7.0, Article 4 (Right to Worship or Non-Worship)
 - **Referenced by:** CUR-D.1 §1.10, DIM

@@ -3,9 +3,9 @@
 
 *Code of Universe Regulations — Non-Human Cognitive Actors Domain*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-07
-- **Status:** RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 
@@ -39,12 +39,12 @@ this manual adds is mechanics: forms, timelines, who does what in what order.
 
 | Section | Title | Status |
 |---|---|---|
-| `NIM.0` | Introduction and Scope (below) | Drafted |
-| `NIM.3` | [Ombuds Office Reporting Channel](NIM.3.md) | Drafted |
-| `NIM.4` | [Accountability and Enforcement Procedure](NIM.4.md) | Drafted |
-| `NIM.5` | [Telepathic Restraining Order Petition](NIM.5.md) | Drafted |
+| `NIM.0` | Introduction and Scope (below) | Published |
+| `NIM.3` | [Ombuds Office Reporting Channel](NIM.3.md) | Published |
+| `NIM.4` | [Accountability and Enforcement Procedure](NIM.4.md) | Published |
+| `NIM.5` | [Telepathic Restraining Order Petition](NIM.5.md) | Published |
 
-No other section number is cited by any drafted CUR-N or CUR-X Part. This
+No other section number is cited by any CUR-N or CUR-X Part. This
 table is not a placeholder roster for future sections — a number is added here
 only when a title actually cites it, consistent with the discipline stated in
 `docs/manuals/NIM.md`'s own opening note that a manual states nothing the CUR

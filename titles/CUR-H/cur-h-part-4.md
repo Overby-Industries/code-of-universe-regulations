@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Human*
 
 - **Document ID:** CUR-H.4
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-27
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-H.2
 - **Implements:** RFAL Human Bill of Rights Article II §2.3, Article IV §4.1(2), and Article VII §7.3; RFAL Non-Consensual Extraction Accountability Framework v1.5.3
 - **Referenced by:** CUR-N.2 §2.9(a)(2), CUR-H.2 §2.9(a)(1), CUR-H.5
@@ -284,10 +284,10 @@ possible; here, the surviving remainder would be worse than nothing.
 | §4.2, §4.3 | No corresponding regulation. `DOMAIN_HUMAN` carries no rules in the baseline set | Not modelled |
 | §4.9(b) | Evidentiary weight is adjudicative and out of scope for the FSM | Not modelled |
 | §4.10 | Stated as an interpretive rule; there is no transition it could guard | Not modelled |
-| CUR-H.1 | Definitions and Scope for the Human domain | Drafted |
-| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Drafted |
-| CUR-H.5 | Bodily Autonomy and Self-Determination, implementing RFAL Human Bill Article IV §4.1 | Drafted |
-| CUR-A.7 | Protection from psychological harm for animals, cited by §4.12 | Drafted |
+| CUR-H.1 | Definitions and Scope for the Human domain | Published |
+| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Published |
+| CUR-H.5 | Bodily Autonomy and Self-Determination, implementing RFAL Human Bill Article IV §4.1 | Published |
+| CUR-A.7 | Protection from psychological harm for animals, cited by §4.12 | Published |
 
 Note on `libcur`. §4.4 is the provision most worth modelling and the least
 tractable. Its subject is an authority that must not exist, and the library has

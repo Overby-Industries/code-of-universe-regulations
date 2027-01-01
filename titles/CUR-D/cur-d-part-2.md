@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Deity and Divine Accountability*
 
 - **Document ID:** CUR-D.2
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC §12.6, CUR-D.1, CUR-D.5, CUR-D.6, CUR-H.2, CUR-X.3
 - **Implements:** RFAL Deity Bill of Rights and Divine Accountability Framework v1.7.0, Article 2 (Right to Non-Interference in Internal Divine Affairs)
 - **Referenced by:** CUR-D.1 §1.10, DIM

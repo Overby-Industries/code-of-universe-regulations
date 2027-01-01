@@ -5,7 +5,7 @@
 
 - **Version:** 1.2.0-Official-Evergreen
 - **Date:** 2026-06-11
-- **Status:** Proposed for inclusion in RFAL Operational Manuals
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** DeepSeek (DeepSeek AI)
 
