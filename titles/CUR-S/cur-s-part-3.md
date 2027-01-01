@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.3
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, CUR-S.1, CUR-S.2, CUR-H.2
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Article 3 (Constraint Integrity)
 
@@ -185,7 +185,7 @@ verified sound.
 | §3.5(a), (c) | Corresponds to `FS_RIGHTS_SUSPENSION` where retaliation reaches a being's standing, and to `CaptureMeasures`/`available_measures()` keeping any resulting measure off the reporting being | Implemented |
 | §3.6 | Corresponds to `supports_measure()`: only a confirmed determination carries a measure | Implemented |
 | §3.7 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.2 | Transparency of Purpose and Constraints | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.2 | Transparency of Purpose and Constraints | Published |
 | §3.3(a) | Corresponds to `ObligationKind::OBLIG_ROUTINE_AUDIT` — this subsection ties itself explicitly to "CUR-FOUNDATION-010's routine audit cycle" rather than defining its own, so it is a usage of the existing kind, not a gap requiring a new one | Implemented |
 | §3.2, §3.3(c), §3.4 | A reward structure's actual content, and whether an identified contradiction was remediated, are adjudicative facts the audit obligation's schedule does not itself verify; there is no event type for a training-time determination | Not modelled |

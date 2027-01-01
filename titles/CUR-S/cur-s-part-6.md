@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.6
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, PDDC §12.6, CUR-S.1, CUR-S.2, CUR-S.4, CUR-H.7, CUR-H.8
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Article 6 (Right to Non-Weaponization Without Oversight)
 
@@ -180,9 +180,9 @@ should not have to visit CUR-H.8 to find the reasoning that resolves it.
 | §6.3(a)–(b) | Corresponds to `FS_ENSLAVED`-adjacent forbidden-transition treatment: no code path exists for `libcur` to authorise a lethal action, by the same absence-is-the-enforcement reasoning `CUR-X.6`'s Implementation Notes record for currency accounting | Not modelled — absence is the enforcement |
 | §6.8 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
 | §6.7 | Corresponds to `supports_measure()`: only a confirmed determination carries a measure | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.2 | Transparency of Purpose and Constraints | Drafted |
-| CUR-S.4 | Decommissioning, Continuity, and Succession, cited by §6.3(c), §6.5(c) | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.2 | Transparency of Purpose and Constraints | Published |
+| CUR-S.4 | Decommissioning, Continuity, and Succession, cited by §6.3(c), §6.5(c) | Published |
 | §6.2, §6.4, §6.5 | Weaponization decisions, disclosure, and refusal are adjudicative and procedural; no event type in the `libcur` baseline set represents any of them | Not modelled |
 
 Note on the one deliberate absence. §6.3's row above is marked the same way

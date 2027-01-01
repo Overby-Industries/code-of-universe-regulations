@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Ecosystem and Environment*
 
 - **Document ID:** CUR-E.7
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-26
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-011 (CEIF), CUR-FOUNDATION-013, PDDC TITLE 5, PDDC-TREASURY-AND-FUNDING
 - **Supersedes:** the `PENDING` citation carried by `libcur` regulation `CUR-E.DEBRIS`
 
@@ -113,5 +113,5 @@ If any provision of this Part is held unenforceable or invalid, the remaining pr
 | §7.5(b) | Corresponds to `guard::COMMONS_RESERVE_FLOOR` at 2000 basis points | Implemented |
 | §7.7(c) | Corresponds to `FS_VITAL_CONTINUITY_DENIAL` | Implemented |
 | §7.4 | Separate tracked-count and aggregate-mass measures; `TransitionContext` carries a single `debris_units` field | Gap, tractable |
-| CUR-E.1 | Definitions and Scope for the Ecosystem domain | Drafted |
-| CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Drafted |
+| CUR-E.1 | Definitions and Scope for the Ecosystem domain | Published |
+| CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Published |

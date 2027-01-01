@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Cross-Domain*
 
 - **Document ID:** CUR-X.3
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-26
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5
 - **Referenced by:** CUR-N.2 §2.7, CUR-S §4.9, CUR-E §7.8
 
@@ -163,7 +163,7 @@
 | §3.6(e) | Corresponds to the `actor` and `fsmState` columns on `LogRecord` | Implemented |
 | §3.3(a)(4)-(6) | Precedence rules are not yet modelled; `libcur` evaluates one regulation set rather than resolving between domains | Not modelled |
 | §3.7 | Representation and standing are procedural and out of scope for the FSM | Not modelled |
-| CUR-X.1 | Definitions and Scope for the Cross-Domain layer | Drafted |
+| CUR-X.1 | Definitions and Scope for the Cross-Domain layer | Published |
 | CUR-X.2 | No subject assigned, per CUR-X.1 §1.5 | Reserved |
 
 Note on §3.3 and `libcur`. The library composes regulations by union: where

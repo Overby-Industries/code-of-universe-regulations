@@ -69,7 +69,7 @@ mapping each provision to what enforces it.
 
 ## 3. The status vocabulary
 
-The Implementation Notes table uses five values. They mean precisely this:
+The Implementation Notes table uses seven values. They mean precisely this:
 
 | Status | Meaning |
 |---|---|
@@ -78,6 +78,8 @@ The Implementation Notes table uses five values. They mean precisely this:
 | **Gap, tractable** | Nothing enforces it, it *could* be enforced, and the note says roughly how. These are the queue. |
 | **Not modelled** | Nothing enforces it and nothing should. Usually because the provision is substantive rather than structural — you cannot write a guard for whether an advocate's assessment was sound. |
 | **To be drafted** | The provision refers to a Part that does not exist yet. |
+| **Published** | The Part or manual the row names has been written and can be read. |
+| **Reserved** | The number is held and has no subject. |
 
 **"Not modelled" is not a euphemism for "unfinished."** Some provisions are
 deliberately outside the machine, and saying so is more honest than a check that

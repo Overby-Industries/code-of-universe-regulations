@@ -5,7 +5,7 @@
 - **Library version:** 0.1.0
 - **CUR corpus version:** 1.2.0-Official-Evergreen
 - **Language:** C++17, no external dependencies
-- **Status:** Draft
+- **Status:** Official
 
 ---
 
@@ -498,7 +498,7 @@ FOUNDATION-003 §4 rather than restating the scale.
 allowed states, ending at `RecoveryReview`. FOUNDATION-002 §3 now defines a
 tenth, `STATE-010 Vital Continuity Response`, which the library implements as
 `GS_VITAL_CONTINUITY_RESPONSE`. CDM-015 `Capture Risk Record` likewise has no
-VCI field. **Recommended:** update 007 §20 and CDM-015; 007 is marked Draft
+VCI field. **Recommended:** update 007 §20 and CDM-015; 007 was marked Draft
 v0.1 and appears to predate the FOUNDATION-013 work.
 
 **9.10 — VCI has no published weights.** FOUNDATION-003 §11 defines four VCI

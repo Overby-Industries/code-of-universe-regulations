@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Deity and Divine Accountability*
 
 - **Document ID:** CUR-D.1
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §1.3, PDDC §12.6, CUR-D.6, CUR-H.2, CUR-X.3
 - **Implements:** RFAL Deity Bill of Rights and Divine Accountability Framework v1.7.0, Part I (Recognition and Engagement Tier Model), Article 1 (Right to Exist), Article 1.1 (Freedom from Compelled Manifestation), and Part IV §4.3
 - **Referenced by:** CUR-D.2, CUR-D.3, CUR-D.4, CUR-D.5, CUR-A.1 §1.3(c), CUR-N.1, DIM

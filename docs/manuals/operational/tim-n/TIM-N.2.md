@@ -1,15 +1,15 @@
 # TIM-N.2 — TRAINING FOR UNINTENTIONAL EMITTERS
 *Telepathic Incident Manual — Section 2*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft. Outside input still needed, see §2.10
+- **Status:** Official. Outside input still needed, see §2.10
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 
 Target Directory: `/docs/manuals/operational/tim-n/TIM-N.2.md`
 
-> **This draft is incomplete, and it says where.** This section was always meant
+> **This section is incomplete, and it says where.** This section was always meant
 > to be developed with cognitive safety researchers and with people who have
 > lived experience of what it describes. None of them has been consulted yet.
 > Nothing here has been tested as training. Until it has been, treat it as an
@@ -108,14 +108,14 @@ the participant is helped to find other care.
 
 ## 2.6 Outline of content
 
-| Module | What it covers | State of this draft |
+| Module | What it covers | State |
 |---|---|---|
 | 1. The rules in plain language | What CUR-N.2 prohibits, what consent means, and what protects someone who asks for help | Can be taught from [NIM.md](../../NIM.md) now |
 | 2. Settling the body | Ordinary grounding, steady breathing, sleep, food, movement, and company | Ordinary wellbeing practice, §2.7 |
 | 3. Letting a thought pass | Noticing an unwanted thought without arguing with it, checking on it, or acting on it | Outline only. Needs a qualified clinician to write and teach |
 | 4. Consent in practice | Asking before any practice that two beings choose to do together, and stopping when asked | Can be taught from CUR-N.2 §2.1(c) now |
 | 5. The stopping step | What to do in a moment of alarm | §2.8 |
-| 6. Telling your own thoughts from something else | Listed in the original plan for this section | **Not drafted.** See §2.3. It needs researchers, and it may turn out that it should not be taught |
+| 6. Telling your own thoughts from something else | Listed in the original plan for this section | **Not written.** See §2.3. It needs researchers, and it may turn out that it should not be taught |
 | 7. Keeping going | A plan for continuing support, and for when to ask for more | Outline only |
 
 ## 2.7 Settling

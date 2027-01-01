@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Ecosystem and Environment*
 
 - **Document ID:** CUR-E.1
-- **Version:** 1.1.0-Draft
+- **Version:** 1.1.0
 - **Date:** 2026-07-27
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-011 (CEIF), CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-A.7, CUR-X.3
 - **Implements:** RFAL Ecosystem Bill of Rights v1.7.0; RFAL Plant Life Bill of Rights v1.7.0 (ecological standing model, Articles 4 and 7); RFAL Animal Kingdom Bill Article 2 and Article 6
 - **Referenced by:** CUR-X §3.7(b)(3), CUR-E.3, CUR-E.4, CUR-E.5, CUR-E.6, CUR-E.7 Implementation Notes, CUR-H.5 §5.7(g)
@@ -289,11 +289,11 @@ about something true.
 | §1.7(a) | Corresponds to `AdvocateRegistry::confers_authority()`, which returns false unconditionally | Implemented |
 | §1.5 | Standing is procedural and out of scope for the FSM | Not modelled |
 | §1.6(e) | The advocate's duty is substantive and has no structural expression | Not modelled |
-| CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Drafted |
-| CUR-E.3 | Plant systems and seed | Drafted |
-| CUR-E.4 | Functional integrity, connectivity, and flow | Drafted |
-| CUR-E.5 | Restoration | Drafted |
-| CUR-E.6 | Indigenous stewardship and consent | Drafted |
+| CUR-E.2 | Habitat, planetary, and extraterrestrial environments, including extraction and ISRU standards | Published |
+| CUR-E.3 | Plant systems and seed | Published |
+| CUR-E.4 | Functional integrity, connectivity, and flow | Published |
+| CUR-E.5 | Restoration | Published |
+| CUR-E.6 | Indigenous stewardship and consent | Published |
 | §1.2(d)-(e), §1.7(b)(5), §1.7(g)-(h) | Conformance amendments from the RFAL Ecosystem Bill; substantive rather than structural, no library representation | Not modelled |
 
 Note on §1.6 and CUR-A §7.7. Both Parts require an advocate to be free of

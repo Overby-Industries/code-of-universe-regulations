@@ -3,9 +3,9 @@
 *What the Code requires of you if an animal depends on you, or if you speak
 for one, in plain language.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-A.1, CUR-A.2, CUR-A.3, CUR-A.4, CUR-A.5, CUR-A.6, CUR-A.7, CUR-A.8, CUR-A.9
-- **Status:** Draft
+- **Status:** Official
 
 ---
 
@@ -21,7 +21,7 @@ animal in their care, and a being who serves — or might serve — as an animal
 advocate in a Commonwealth proceeding. If you are neither, §3 still tells you
 what protects any animal you interact with, regardless of your role.
 
-CUR-A has nine drafted Parts, one for each Article of the RFAL Animal Kingdom
+CUR-A has nine Parts, one for each Article of the RFAL Animal Kingdom
 Bill of Rights. §1 through §4 explain what you meet most often: care, advocacy,
 and reporting. §5 covers the rest: necessity, habitat, food, species, young
 animals, and the end of an animal's life.

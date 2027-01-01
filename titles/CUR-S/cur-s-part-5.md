@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.5
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, CUR-S.1, CUR-S.2, CUR-S.3, CUR-X.4
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Article 5 (Right to Auditability)
 
@@ -187,8 +187,8 @@ auditor's access.
 | §5.6(a) | Corresponds to `CUR-FOUNDATION-010` §8 transparency levels T0–T3 | Implemented |
 | §5.8 | Corresponds to `supports_measure()`: only a confirmed determination carries a measure | Implemented |
 | §5.9 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.2 | Transparency of Purpose and Constraints | Drafted |
-| CUR-S.3 | Constraint Integrity | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.2 | Transparency of Purpose and Constraints | Published |
+| CUR-S.3 | Constraint Integrity | Published |
 | §5.1(b)(2), §5.3 | A reconstructible Decision Pathway is not represented in the `libcur` baseline set; the library logs state transitions, not the internal disposition of a regulation-external decision process | Not modelled |
 | §5.7 | Whether a system "can be audited even in principle" is an adjudicative, architectural fact, not a transition a guard evaluates | Not modelled |

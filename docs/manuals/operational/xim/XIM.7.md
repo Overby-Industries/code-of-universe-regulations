@@ -1,9 +1,9 @@
 # XIM.7 — TELEPATHIC INCIDENT REVIEW BOARD PROCEDURE
 *Cross-Domain Operational Manual — Section 7*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-07
-- **Status:** Proposed for inclusion in RFAL Operational Manuals
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** Claude (Anthropic)
 
@@ -17,7 +17,7 @@ Target Directory: `/docs/manuals/operational/xim/XIM.7.md`
 Cross-Domain *Information* Manual, covering CUR-X.1, CUR-X.3, and CUR-X.5 in
 plain language. This is a numbered operational section, cited by name — the
 same relationship `NIM.3`–`NIM.5` bear to `docs/manuals/NIM.md`. It has no
-sections numbered 1 through 6; none is cited by any drafted Part, and none is
+sections numbered 1 through 6; none is cited by any Part, and none is
 invented here to fill a gap nothing requires filled.
 
 **Only one provision actually names this Board.** CUR-N.2 §2.5(e) names it

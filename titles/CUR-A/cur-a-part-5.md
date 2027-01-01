@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Animal*
 
 - **Document ID:** CUR-A.5
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC §12.6, CUR-A.1, CUR-A.7, CUR-H.2, CUR-H.3, CUR-X.3
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.7.0, Article 5 (Recognition of Sentience) and Shared Article D (Dignity in Discourse)
 - **Referenced by:** CUR-A.1 §1.10, AAM

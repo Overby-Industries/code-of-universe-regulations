@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Ecosystem and Environment*
 
 - **Document ID:** CUR-E.5
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC §12.6, CUR-E.1, CUR-E.2, CUR-E.3, CUR-E.4, CUR-X.3, CUR-X.4
 - **Implements:** RFAL Ecosystem Bill of Rights v1.7.0, Article 6; RFAL Plant Life Bill of Rights v1.7.0, Article 7; RFAL Human Bill §5.4(2)
 - **Referenced by:** CUR-E.3, CUR-E.4, CUR-E.6, EHM

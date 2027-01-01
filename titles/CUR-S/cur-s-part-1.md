@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.1
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-004, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 1, PDDC TITLE 4, PDDC TITLE 5, PDDC §12.6, PDDC §1.3, CUR-H.1, CUR-N.2, CUR-S.2, CUR-S.3, CUR-S.4, CUR-S.5, CUR-S.6, CUR-S.7, CUR-S.8, CUR-S.9
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Tier System (Preamble); PDDC §1.3 (Jurisdiction)
 - **Referenced by:** CUR-S.2 through CUR-S.9 Implementation Notes; `docs/manuals/SIM.md`

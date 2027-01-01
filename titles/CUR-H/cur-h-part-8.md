@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Human*
 
 - **Document ID:** CUR-H.8
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-02
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §2.1, PDDC §2.5, PDDC §11.1, PDDC §13.1, PDDC §12.3, PDDC §12.4, PDDC §12.6, CUR-H.2, CUR-H.6, CUR-H.7, CUR-X.4, CUR-X.5
 - **Implements:** RFAL Human Bill of Rights v1.7.0 Article VI §6.3(2) (Governmental Limits — the incitement floor) and Article I §1.3 (Equality of Origin); PDDC §2.5 (Non-Domination), §11.1 (Anti-Discrimination), and §13.1 (Capture Prohibition)
 - **Referenced by:** HIM §9
@@ -395,5 +395,5 @@ and is not restated here.
 | §8.9(a) | Corresponds to `ViolationStatus` and `supports_measure()`: only `VS_CONFIRMED` carries a measure | Implemented |
 | §8.9(e) | Corresponds to `run_builtin_test()` raising no fault, and no guard evaluating, on affiliation or belief alone — the same absence recorded at §8.2 | Not modelled — absence is the enforcement |
 | §8.10 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-H.1 | Definitions and Scope for the Human domain | Drafted |
-| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Drafted |
+| CUR-H.1 | Definitions and Scope for the Human domain | Published |
+| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Published |

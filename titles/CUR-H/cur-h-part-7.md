@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Human*
 
 - **Document ID:** CUR-H.7
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-28
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §12.3, PDDC §12.4, PDDC §12.6, CUR-H.2, CUR-H.4, CUR-H.5, CUR-H.6, CUR-N.4, CUR-X.4, CUR-E.2
 - **Implements:** RFAL Human Bill of Rights v1.7.0 Article I (Inherent Dignity and Cosmic Origin) and Article IV §4.1; PDDC §10.1(a)-(c) and §12.3(a)(1)
 - **Referenced by:** CUR-H.6 Implementation Notes
@@ -440,8 +440,8 @@ purpose it is actually relevant to.
 | §7.15(g) | Corresponds to `OBLIG_ROUTINE_AUDIT` and `OBLIG_MONITOR_PRACTICE`, which act on a schedule rather than on a complaint | Implemented |
 | §7.5(b), §7.10(a) | Absolute prohibitions with no corresponding event; there is no code path to remove because none was ever written | Not modelled |
 | §7.9 | Reasonable apprehension is a substantive assessment | Not modelled |
-| CUR-H.1 | Definitions and Scope for the Human domain | Drafted |
-| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Drafted |
+| CUR-H.1 | Definitions and Scope for the Human domain | Published |
+| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Published |
 
 Note on §7.12(d), which is where this Part is enforced rather than merely
 stated. §7.12(c)(3) requires review at intervals and §7.12(d) puts the burden on

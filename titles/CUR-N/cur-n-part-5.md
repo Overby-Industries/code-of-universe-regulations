@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Non-Human Cognitive Actors*
 
 - **Document ID:** CUR-N.5
-- **Version:** 1.1.0-Draft
+- **Version:** 1.1.0
 - **Date:** 2026-07-27
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-N.2, CUR-N.4
 - **Referenced by:** CUR-N.2 §2.8(d), §2.9(a)(1), CUR-N.4 §4.9(e)
 
@@ -279,8 +279,8 @@ that keeps amnesty from operating at the Target's expense.
 | §5.6 | Amnesty has no representation in the library; a disclosure is an event the FSM does not currently define | Not modelled |
 | §5.8(b) | Corresponds to `is_adjudicated` / `supports_measure` and to `latest_sanctionable_violation`; a measure cannot become active against an allegation | Implemented |
 | §5.10(e) | Corresponds to `VS_OVERTURNED` and the one-way `adjudication_permitted` table | Implemented |
-| CHIM.1 | Amnesty and Disclosure procedure referenced by §5.6 and by CUR-N.2 §2.8(d) | Drafted at `docs/manuals/operational/chim/CHIM.1.md` |
-| CUR-N.1 | Definitions and Scope for the domain | Drafted |
+| CHIM.1 | Amnesty and Disclosure procedure referenced by §5.6 and by CUR-N.2 §2.8(d) | Published at `docs/manuals/operational/chim/CHIM.1.md` |
+| CUR-N.1 | Definitions and Scope for the domain | Published |
 | CUR-N.3 | No subject assigned | Reserved |
 
 Gap closed in `libcur`, and a correction. The first draft of this Part recorded

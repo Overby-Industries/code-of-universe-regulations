@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Animal*
 
 - **Document ID:** CUR-A.7
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-27
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, CUR-H.4, CUR-N.2, CUR-X.3
 - **Implements:** RFAL Animal Kingdom Bill of Rights v1.6.0 Article 7 (Protection from Cognitive Harm), Shared Article B (Participation Through Advocates), and Shared Article C (Accurate Representation); RFAL Tier Assessment Protocol
 - **Referenced by:** CUR-A.1 through CUR-A.6, CUR-A.8, CUR-A.9, CUR-N.2 §2.7, CUR-X §3.7(b)(1), CUR-H.2 §2.10, CUR-H.4 §4.12, CUR-N.4 §4.13, CUR-N.5 §5.11, CUR-D.6 §6.10, RFAL Plant Life Bill §5
@@ -274,9 +274,9 @@ and rarely examined, and PDDC §12.6 admits no exception for it.
 | §7.7(h) | Corresponds to `EV_ADVOCATE_APPOINTED` and to `to_string(AdvocateResult)` naming the failed subsection | Implemented |
 | §7.6 | Standing is procedural and out of scope for the FSM | Not modelled |
 | §7.7(e), §7.7(f) | The advocate's duty is substantive and has no structural expression | Not modelled |
-| CUR-A.1 | Definitions and Scope for the Animal domain, including the tier model in full, and RFAL Animal Bill Article 1 | Drafted |
-| CUR-A.2 through CUR-A.6 | RFAL Animal Bill Articles 2 through 6 | Drafted |
-| CUR-A.8, CUR-A.9 | Developmental Fulfilment, and Natural Death and Humane Euthanasia | Drafted |
+| CUR-A.1 | Definitions and Scope for the Animal domain, including the tier model in full, and RFAL Animal Bill Article 1 | Published |
+| CUR-A.2 through CUR-A.6 | RFAL Animal Bill Articles 2 through 6 | Published |
+| CUR-A.8, CUR-A.9 | Developmental Fulfilment, and Natural Death and Humane Euthanasia | Published |
 
 Note on `DOMAIN_ANIMAL` and §7.7. The baseline regulation set carries no other
 animal-domain rules, and most of this Part is not FSM-shaped: cognitive harm is

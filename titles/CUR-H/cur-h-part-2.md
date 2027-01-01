@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Human*
 
 - **Document ID:** CUR-H.2
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-26
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-003, CUR-FOUNDATION-005, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5
 - **Implements:** RFAL Human Bill of Rights Article II (Freedom of Thought, Conscience, and Inquiry) and Section 4.2 (Cognitive Liberty)
 - **Referenced by:** CUR-N.2 §2.7, CUR-X §3.10, TIM-N.1 §7, TIM-N §7, CUR-H.5
@@ -285,11 +285,11 @@ are not an implied licence to score access to them.
 | §2.2, §2.3 | No corresponding regulation in the `libcur` baseline set. The domain is `DOMAIN_HUMAN`, which currently carries no rules | Not modelled |
 | §2.5(b)-(g) | Disclosure, explanation, appeal, and correction are procedural and out of scope for the FSM | Not modelled |
 | §2.7 | The thought/expression boundary is adjudicative and not reducible to a transition guard | Not modelled |
-| CUR-H.1 | Definitions and Scope for the Human domain | Drafted |
-| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Drafted |
-| CUR-H.4 | Psychological Harm, cited by CUR-N.2 §2.9(a)(2) and by §2.9(a)(1) of this Part | Drafted |
-| CUR-D.6 | Prohibition on Coercive Worship, cited by §2.3(i) and §2.10 | Drafted |
-| CUR-A.7 | Protection from cognitive harm, cited by §2.10 | Drafted |
+| CUR-H.1 | Definitions and Scope for the Human domain | Published |
+| CUR-H.3 | RFAL Human Bill Article III (Knowledge and Education) | Published |
+| CUR-H.4 | Psychological Harm, cited by CUR-N.2 §2.9(a)(2) and by §2.9(a)(1) of this Part | Published |
+| CUR-D.6 | Prohibition on Coercive Worship, cited by §2.3(i) and §2.10 | Published |
+| CUR-A.7 | Protection from cognitive harm, cited by §2.10 | Published |
 
 Observation from drafting. `FS_CITIZEN_OWNERSHIP` is declared in the
 `ForbiddenState` enum in `include/cur/cur_state.h` but no regulation in the

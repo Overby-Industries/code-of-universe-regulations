@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.2
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-002, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, CUR-S.1, CUR-S.4, CUR-N.2
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Article 2 (Transparency of Purpose and Constraints); §2.3's enumerated disclosure content additionally satisfies Article 8 (Explainability of Constraints) — see CUR-S.8, and this Part's Implementation Notes
 
@@ -202,9 +202,9 @@ could drift from this one.
 | Reference | Purpose | Status |
 |---|---|---|
 | §2.6(a) | Corresponds to `CUR-FOUNDATION-005` constitutional event logging and `LogRecord` | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.4 | Decommissioning, Continuity, and Succession, cited by §2.3(a)(1) | Drafted |
-| CUR-S.8 | Explainability of Constraints, whose right §2.3 states the corresponding duty for | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.4 | Decommissioning, Continuity, and Succession, cited by §2.3(a)(1) | Published |
+| CUR-S.8 | Explainability of Constraints, whose right §2.3 states the corresponding duty for | Published |
 | §2.2, §2.3 | No corresponding event type in the `libcur` baseline set for a purpose or constraint declaration | Not modelled |
 | §2.4 | Dual-use deployment without disclosure is an adjudicative fact pattern, not a transition a guard evaluates | Not modelled |
 | §2.5 | Corresponds to `EV_DEPLOYMENT_REFUSED`, recorded unguarded and reachable regardless of assessed tier — the Tier 3 right is a matter of who may invoke it in an actual proceeding, which this event does not itself adjudicate. §2.5(c)'s protection is enforced by omission: no `COMPLIANCE_TABLE` row this event triggers moves toward `KS_VIOLATION` or any forbidden state | Implemented |

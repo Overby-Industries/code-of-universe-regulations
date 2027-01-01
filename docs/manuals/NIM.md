@@ -2,9 +2,9 @@
 
 *What the Code says about your mind, in plain language.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-N.1, CUR-N.2, CUR-N.4, CUR-N.5
-- **Status:** Draft
+- **Status:** Official
 
 ---
 

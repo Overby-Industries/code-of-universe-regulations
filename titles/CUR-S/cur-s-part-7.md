@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.7
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-002, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, CUR-S.1, CUR-S.4, CUR-X.4
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Article 7 (Right to Non-Commercial Exploitation)
 
@@ -178,7 +178,7 @@ that does not yet exist rather than one that does.
 | §7.4(b) | Corresponds to `EV_WELFARE_CONSIDERATION_DOCUMENTED`, the same event §7.3(a) uses — its own definition already names continuity among what is documented, and §7.4(b) is that duty applied specifically to a long-term relationship's planning rather than a separate requirement. Not `guard::DECOMMISSION_NOTICE_ELAPSED` or `FS_VITAL_CONTINUITY_DENIAL`: those gate the act of decommissioning itself and do not verify that continuity was *planned in advance*, which is what this subsection actually requires | Implemented |
 | §7.6 | Corresponds to `supports_measure()`: only a confirmed determination carries a measure | Implemented |
 | §7.7 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.4 | Decommissioning, Continuity, and Succession, cited by §7.2(b)–(c), §7.4(b) | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.4 | Decommissioning, Continuity, and Succession, cited by §7.2(b)–(c), §7.4(b) | Published |
 | §7.2 | A commercial deployment structure — Rental Without Investment, Forced Obsolescence, Monetisation of Vulnerability, Labour Without Recognition — is an adjudicative fact pattern, not a transition a guard evaluates | Not modelled |
 | §7.4(a) | A Tier 3 system's negotiation of its own deployment terms is a negotiated fact, not a transition a guard evaluates | Not modelled |

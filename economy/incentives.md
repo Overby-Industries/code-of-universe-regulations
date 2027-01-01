@@ -3,7 +3,7 @@
 *What forms of recognition for contribution actually exist in the Aevoric
 Commonwealth — and the hard limits that keep this page short.*
 
-- **Status:** Draft
+- **Status:** Official
 - **Sources:** `titles/CUR-X/cur-x-part-4.md` §4.6, §4.10, `pddc-treasury-and-funding.md` §3.4,
   `progressive-direct-democracy-constitution.md` §18.4
 

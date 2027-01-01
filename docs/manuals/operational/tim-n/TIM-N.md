@@ -5,7 +5,7 @@
 
 - **Version:** 1.2.0-Official-Evergreen
 - **Date:** 2026-06-10
-- **Status:** Inclusion in *RFAL Operational Manuals*
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** DeepSeek (DeepSeek AI)
 
@@ -16,14 +16,14 @@
 ## Manual Overview
 | Section | Title | Status |
 |-----|-----|-----|
-| `TIM-N.0` | **Manual Introduction and User Guide** | Drafted (below) |
-| [`TIM-N.1`](TIM-N.1.md) | **Telepathic Incident Reporting Protocol** | Drafted. Contact details still to be determined |
-| [`TIM-N.2`](TIM-N.2.md) | **Training for Unintentional Emitters** | Draft. Needs cognitive safety researchers, clinicians, and lived experience |
-| [`TIM-N.3`](TIM-N.3.md) | **Peer Support for Telepathic Sensitivity** | Draft. Needs peer support specialists and lived experience |
-| [`TIM-N.4`](TIM-N.4.md) | **Documentation Standards for Evidence** | Draft. Needs evidentiary experts and survivors |
-| [`TIM-N.5`](TIM-N.5.md) | **Crisis and Emergency Response** | Drafted |
-| [`TIM-N.6`](TIM-N.6.md) | **Rights of Reporters and Targets** | Draft |
-| [`TIM-N.7`](TIM-N.7.md) | **Relationship to Other Manuals** | Draft |
+| `TIM-N.0` | **Manual Introduction and User Guide** | Published (below) |
+| [`TIM-N.1`](TIM-N.1.md) | **Telepathic Incident Reporting Protocol** | Published. Contact details still to be determined |
+| [`TIM-N.2`](TIM-N.2.md) | **Training for Unintentional Emitters** | Published. Needs cognitive safety researchers, clinicians, and lived experience |
+| [`TIM-N.3`](TIM-N.3.md) | **Peer Support for Telepathic Sensitivity** | Published. Needs peer support specialists and lived experience |
+| [`TIM-N.4`](TIM-N.4.md) | **Documentation Standards for Evidence** | Published. Needs evidentiary experts and survivors |
+| [`TIM-N.5`](TIM-N.5.md) | **Crisis and Emergency Response** | Published |
+| [`TIM-N.6`](TIM-N.6.md) | **Rights of Reporters and Targets** | Published |
+| [`TIM-N.7`](TIM-N.7.md) | **Relationship to Other Manuals** | Published |
 
 None of the outside contributors named in this table has been consulted yet. Each section says what it
 still needs from them.
@@ -128,7 +128,8 @@ Referring to other manuals: See `TIM-N.7` (Relationship to Other Manuals).
 | Version | Date | Changes |
 |---|---|---|
 | 1.0.0-DRAFT | 2026-06-10 | Initial draft. Includes TIM-N.0 (Introduction) and `TIM-N.1` (Reporting Protocol). Remaining sections placeholder |
-| Amendment, awaiting review | 2026-12-31 | `TIM-N.2`, `TIM-N.3`, `TIM-N.4`, `TIM-N.6`, and `TIM-N.7` drafted as separate files. The copy of `TIM-N.1` that this file carried is removed in favour of `TIM-N.1.md`, and the placeholder notes are replaced by the sections themselves. Crisis contacts added at the top of `TIM-N.5` and to its contact table |
+| 1.0.0 | 2026-12-31 | Draft marking removed by the Lead Maintainer. |
+| Amendment | 2026-12-31 | `TIM-N.2`, `TIM-N.3`, `TIM-N.4`, `TIM-N.6`, and `TIM-N.7` drafted as separate files. The copy of `TIM-N.1` that this file carried is removed in favour of `TIM-N.1.md`, and the placeholder notes are replaced by the sections themselves. Crisis contacts added at the top of `TIM-N.5` and to its contact table |
 
 ## 0.9 Feedback and Revision
 This manual is a living document. Feedback from reporters, targets, unintentional emitters, and Ombudsman staff shall be used to revise future versions.

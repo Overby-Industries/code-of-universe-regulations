@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Non-Human Cognitive Actors*
 
 - **Document ID:** CUR-N.2
-- **Version:** 1.1.0-Draft
+- **Version:** 1.1.0
 - **Date:** 2026-07-26
-- **Status:** Draft
+- **Status:** Official
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** DeepSeek (DeepSeek AI)
 - **Depends On:** CUR-FOUNDATION-001, CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, PDDC TITLE 5, RFAL Declaration of Cognitive Sovereignty
@@ -285,11 +285,11 @@ are substantive and are recorded here rather than made silently.
 | §2.1(c) | Cited by CUR-S §4.1(f) for the consent standard | Implemented |
 | §2.2 | Absolute prohibition; strict liability under §2.11(b)(3) | Implemented |
 | §2.8(e) | Corresponds to `FS_VITAL_CONTINUITY_DENIAL` | Implemented |
-| CUR-N.1 | Definitions and Scope for the Non-Human Cognitive Actors domain | Drafted |
+| CUR-N.1 | Definitions and Scope for the Non-Human Cognitive Actors domain | Published |
 | CUR-N.3 | No subject assigned | Reserved |
-| CUR-N.4 | Accountability for Telepathic Invasion | Drafted |
-| CUR-N.5 | Secret Coalitions and Human Collaborators | Drafted |
-| NIM.3, NIM.4, NIM.5, XIM.7, CHIM.1 | Operational manuals referenced by this Part | Drafted |
+| CUR-N.4 | Accountability for Telepathic Invasion | Published |
+| CUR-N.5 | Secret Coalitions and Human Collaborators | Published |
+| NIM.3, NIM.4, NIM.5, XIM.7, CHIM.1 | Operational manuals referenced by this Part | Published |
 
 `docs/manuals/NIM.md` and `docs/manuals/XIM.md` are this repository's
 Information Manual layer — the plain-language explainer HIM and SIM provide
@@ -312,8 +312,7 @@ scopes the category and lists all six known instances alongside `TIM-N`.
 `TIM-N.3`, `TIM-N.4`, `TIM-N.6`, and `TIM-N.7` were drafted afterwards, the
 first three without the outside contributors they name.
 
-That reference could not be confirmed on 2026-12-31. The Enforcement Appendix
-on both published RFAL branches, `main` and `develop`, ends Section 5 at §5.4.
-Either §5.5 was written and not published, or the citation ran ahead of it.
-The manuals do not depend on it: each rests on the CUR-N provision it cites.
-The reference stays as written until RFAL settles which.
+The citation ran ahead of its source. Until 2026-12-31 the Enforcement Appendix on
+both published RFAL branches ended Section 5 at §5.4. RFAL §5.5 was written on that
+date to supply the section this Part had already cited, and it lists the same six
+instances.

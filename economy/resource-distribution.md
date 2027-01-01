@@ -4,7 +4,7 @@
 it — the ISRU waterfall, the Commons Reserve, and the being-level guarantee
 that makes the whole system something other than a payroll.*
 
-- **Status:** Draft
+- **Status:** Official
 - **Sources:** `pddc-treasury-and-funding.md`, `foundation/cur-foundation-012.md` (CREF §4),
   `titles/CUR-X/cur-x-part-4.md` §4.6
 

@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Cross-Domain*
 
 - **Document ID:** CUR-X.6
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-07-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-002, CUR-FOUNDATION-013, PDDC §9.1, PDDC §9.3, PDDC-TREASURY-AND-FUNDING, CUR-X.4, CUR-X.5
 - **Implements:** PDDC §9.1 (Common Heritage Principle, Type A Entrenched) at its jurisdictional boundary
 - **Referenced by:** CUR-X.4 §4.6 Implementation Notes, `docs/manuals/EIM.md`

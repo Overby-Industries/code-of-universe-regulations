@@ -3,10 +3,10 @@
 *What the Code requires of a body that directs the work of others, in plain
 language.*
 
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Covers:** CUR-X.4, CUR-X.6, and the parts of CUR-X.1, CUR-X.5, and the
   Foundations that reach enterprises directly
-- **Status:** Draft
+- **Status:** Official
 
 ---
 

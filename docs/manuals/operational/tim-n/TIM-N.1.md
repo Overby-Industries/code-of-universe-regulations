@@ -1,9 +1,9 @@
 # TIM-N.1 — TELEPATHIC INCIDENT REPORTING PROTOCOL
 *Telepathic Incident Manual — Section 1*
 
-- **Version:** 1.0.0-DRAFT
+- **Version:** 1.0.0
 - **Date:** 2026-06-10
-- **Status:** Proposed for inclusion in RFAL Operational Manuals
+- **Status:** Official. RFAL Operational Manual (RFAL Enforcement Appendix §5.5)
 - **Primary Author:** Keefe Overby
 - **Contributing Author:** DeepSeek (DeepSeek AI)
 

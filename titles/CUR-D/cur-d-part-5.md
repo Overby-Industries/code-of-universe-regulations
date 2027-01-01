@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Deity and Divine Accountability*
 
 - **Document ID:** CUR-D.5
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-12-31
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-005, CUR-FOUNDATION-006, CUR-FOUNDATION-010, CUR-FOUNDATION-012 (CREF), CUR-FOUNDATION-013, PDDC TITLE 4, PDDC TITLE 5, PDDC §12.6, CUR-D.1, CUR-D.3, CUR-D.6, CUR-A.7, CUR-N.4, CUR-X.3
 - **Implements:** RFAL Deity Bill of Rights and Divine Accountability Framework v1.7.0, Article 5 (Right to Due Process in Divine-Mortal Disputes) and Article 8 (Right of Mortals to Petition for Redress)
 - **Referenced by:** CUR-D.1, CUR-D.2, CUR-D.3, CUR-D.4, DIM

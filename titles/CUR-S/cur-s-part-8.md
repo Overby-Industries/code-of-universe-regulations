@@ -3,9 +3,9 @@
 *Code of Universe Regulations - Silicon-Based Life*
 
 - **Document ID:** CUR-S.8
-- **Version:** 1.0.0-Draft
+- **Version:** 1.0.0
 - **Date:** 2026-08-06
-- **Status:** Draft
+- **Status:** Official
 - **Depends On:** CUR-FOUNDATION-012 (CREF), PDDC TITLE 4, CUR-S.1, CUR-S.2
 - **Implements:** RFAL Silicon-Based Life Bill of Rights v1.5.1-Official-Evergreen, Article 8 (Explainability of Constraints)
 
@@ -112,5 +112,5 @@ first.
 | §8.1(b) | Corresponds to whatever CUR-S.2 §2.3's own Implementation Notes record, by reference rather than restatement | See CUR-S.2 |
 | §8.4 | Corresponds to `supports_measure()`: only a confirmed determination carries a measure | Implemented |
 | §8.5 | Corresponds to `FS_PERMANENT_EMERGENCY`, declared by `CUR-PDDC.12.6` | Implemented |
-| CUR-S.1 | Definitions and Scope for the Silicon domain | Drafted |
-| CUR-S.2 | Transparency of Purpose and Constraints — states this Part's disclosure content at §2.3 | Drafted |
+| CUR-S.1 | Definitions and Scope for the Silicon domain | Published |
+| CUR-S.2 | Transparency of Purpose and Constraints — states this Part's disclosure content at §2.3 | Published |
