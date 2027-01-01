@@ -223,7 +223,7 @@ when the condition that prompted it has passed.
 | CUR-H | This Part does not apply to human beings, per §6.8(c). Access to healthcare is unaffected by it. |
 | CUR-S | Digital simulation of a species is not the species and does not satisfy §6.2. |
 | CUR-D | A claim of dominion over animals confers no right to alter or end a species, per CUR-D.6 §6.2. |
-| CUR-E | The system a species belongs to is governed by CUR-E. Introduction of organisms is contamination under CUR-E.2 §2.6(a). Seed and plant lineages are protected by the RFAL Plant Life Bill Article 5. |
+| CUR-E | The system a species belongs to is governed by CUR-E. Introduction of organisms is contamination under CUR-E.2 §2.6(a). Seed and plant lineages are protected by CUR-E.3 §3.8 through §3.10. |
 | CUR-N | Not ordinarily engaged. |
 | CUR-X | Species interests enter under CUR-X §3.7(b)(1) and conflicts are resolved under CUR-X §3.3. |
 

@@ -167,7 +167,10 @@ Current status:
 | CUR-D.4 | CUR-D.6 §6.9(e); RFAL Deity Bill Article 4 — worship and non-worship | Drafted |
 | CUR-D.5 | CUR-D.6 §6.8(g); RFAL Deity Bill Articles 5 and 8 — due process in divine-mortal disputes | Drafted |
 | CUR-N.1 | CUR-N.2, CUR-N.4, CUR-N.5 Implementation Notes — definitions and scope for the Non-Human Cognitive Actors domain | Drafted |
-| CUR-E.3, CUR-E.4, CUR-E.5, CUR-E.6 | No subject assigned. CUR-E.1 Implementation Notes list the RFAL articles that no Part yet carries | Reserved |
+| CUR-E.3 | CUR-E.1 Implementation Notes; RFAL Plant Life Bill Articles 1 through 5 and 8 — plant systems and seed | Drafted |
+| CUR-E.4 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Articles 1 through 5 — functional integrity, connectivity, and flow | Drafted |
+| CUR-E.5 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Article 6 and Plant Life Bill Article 7 — restoration | Drafted |
+| CUR-E.6 | CUR-E.1 Implementation Notes; RFAL Ecosystem Bill Article 7 and Plant Life Bill Article 6 — Indigenous stewardship and consent. Indigenous review still needed | Drafted |
 | CUR-N.3 | No subject assigned | Reserved |
 | CUR-X.2 | No subject assigned | Reserved |
 
@@ -196,7 +199,10 @@ hides in the Implementation Notes of the Part that made it. Searching every titl
 for "To be drafted" before claiming that none remains is what would have caught it
 both times, and at this writing that search returns nothing.
 
-Six numbers remain reserved: CUR-E.3 through CUR-E.6, CUR-N.3, and CUR-X.2. None has been given a subject, and none is drafted merely because it is empty.
+CUR-E.3 through CUR-E.6 were reserved without a subject when that list was closed. Their
+subjects were assigned afterwards, from the articles of the RFAL Plant Life and Ecosystem
+Bills that no Part yet carried. Two numbers remain reserved: CUR-N.3 and CUR-X.2. Neither
+has been given a subject, and neither is drafted merely because it is empty.
 
 The one reference that ran upstream is closed. CUR-E was drafted with no RFAL
 bill of rights behind it, and `CUR-E.1 §1.11` recorded what an RFAL Ecosystem

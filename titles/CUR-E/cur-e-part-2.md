@@ -217,7 +217,7 @@ the fault occurred earlier, at the point the margin was not provided.
 | §2.2(c), §2.2(d) | Corresponds to `guard::LIFE_SUPPORT_MARGIN` and regulation `CUR-E.2.2`, applied to `EV_DOCKING` | Implemented |
 | §2.4(b) | Pre-operation life assessment is procedural | Not modelled |
 | §2.6(c) | The irreversibility stopping rule is adjudicative | Not modelled |
-| CUR-E.3 through CUR-E.6 | No subject assigned, per CUR-E.1 Implementation Notes | Reserved |
+| CUR-E.3 through CUR-E.6 | Plant systems and seed; functional integrity; restoration; Indigenous stewardship and consent | Drafted |
 
 Note on §2.2(c) and the library. The reserve obligation is now enforced rather
 than stated. `TransitionContext` carries `life_support_reserve_units` and
